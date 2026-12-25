@@ -1,0 +1,3224 @@
+{
+ "source": "https://rocket-wolf-cherry-lion.grok.me",
+ "capturedAt": "2026-12-25T21:34:29.889Z",
+ "note": "Archive fidèle de l'ancienne app. Directive du 25 déc. 2026 : ses mouvements ne sont PAS repris dans la nouvelle version ; on garde la structure et l'esprit des 5 pages.",
+ "meta": {
+  "name": "Sadhana",
+  "description": "Programme Kundalini Yoga de 30 jours, guidé à la voix.",
+  "themeColor": "#F3EEE6",
+  "lang": "fr"
+ },
+ "design": {
+  "colors": {
+   "bg": "#f3eee6",
+   "bgDeep": "#e8e0d2",
+   "surface": "#faf7f1",
+   "surfaceHover": "#f1ebe0",
+   "fg": "#1c1916",
+   "muted": "#6a635a",
+   "accent": "#7a4a38",
+   "accentFg": "#faf7f1",
+   "border": "#e0d8cc"
+  },
+  "fonts": [
+   "Fraunces (titres)",
+   "Figtree (texte) — Google Fonts, non auto-hébergées"
+  ],
+  "darkMode": false,
+  "logo": "deux cercles et un triangle, trait accent",
+  "icons": "Lucide"
+ },
+ "navigation": [
+  {
+   "label": "Aujourd’hui",
+   "path": "/"
+  },
+  {
+   "label": "Programme",
+   "path": "/programme"
+  },
+  {
+   "label": "Souffle",
+   "path": "/souffle"
+  },
+  {
+   "label": "Journal",
+   "path": "/journal"
+  },
+  {
+   "label": "Voie",
+   "path": "/a-propos"
+  },
+  {
+   "label": "Lecteur",
+   "path": "/pratique/{1-30|eveil|anxiete|sommeil|serie}"
+  }
+ ],
+ "weeks": {
+  "1": {
+   "title": "Ancrage",
+   "aim": "Colonne, nombril, souffle.",
+   "minutes": "18–25 min"
+  },
+  "2": {
+   "title": "Feu",
+   "aim": "Souffle de feu, Sat Kriya, plexus.",
+   "minutes": "25–32 min"
+  },
+  "3": {
+   "title": "Clarté",
+   "aim": "Glandes, gorge, troisième œil.",
+   "minutes": "30–38 min"
+  },
+  "4": {
+   "title": "Maîtrise",
+   "aim": "Tu n’apprends plus le geste. Tu le tiens.",
+   "minutes": "35–45 min"
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Première colonne",
+   "kicker": "Jour 1",
+   "kind": "practice",
+   "intention": "Tu t’assieds, tu respires, tu bouges la colonne.",
+   "focus": "Colonne et souffle",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "shrugs",
+     "name": "Haussements d’épaules",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "cat-cow",
+     "name": "Chat-vache",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Colonne vivante",
+   "kicker": "Jour 2",
+   "kind": "practice",
+   "intention": "Le bassin mène. Le souffle coud.",
+   "focus": "Flexions et torsions",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "spinal-twist",
+     "name": "Torsion assise",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "side-bend",
+     "name": "Inclinaisons latérales",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "life-nerve",
+     "name": "Étirement du nerf de vie",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Feu navel",
+   "kicker": "Jour 3",
+   "kind": "practice",
+   "intention": "Le nombril est le foyer. On l’allume sans le forcer.",
+   "focus": "Centre navel",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "life-nerve-both",
+     "name": "Nerf de vie, jambes tendues",
+     "durationSec": 60,
+     "softSec": 60
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 45,
+     "softSec": 30
+    },
+    {
+     "id": "frog",
+     "name": "Grenouille",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "rock",
+     "name": "Posture du roc",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Le souffle se pose",
+   "kicker": "Jour 4",
+   "kind": "practice",
+   "intention": "Maîtriser le souffle, c’est cesser de le chasser.",
+   "focus": "Respiration",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "shrugs",
+     "name": "Haussements d’épaules",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 45,
+     "softSec": 30
+    },
+    {
+     "id": "box",
+     "name": "Respiration carrée",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Sat Kriya — 3 minutes",
+   "kicker": "Jour 5",
+   "kind": "practice",
+   "intention": "Trois minutes suffisent à rencontrer le canal.",
+   "focus": "Sat Kriya",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "cat-cow",
+     "name": "Chat-vache",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Kriya de la colonne",
+   "kicker": "Jour 6",
+   "kind": "practice",
+   "intention": "Une colonne souple porte une pratique ferme.",
+   "focus": "Série dorsale",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 150,
+     "softSec": 98
+    },
+    {
+     "id": "spinal-twist",
+     "name": "Torsion assise",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "life-nerve",
+     "name": "Étirement du nerf de vie",
+     "durationSec": 150,
+     "softSec": 98
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "week": 1,
+   "weekTitle": "Ancrage",
+   "title": "Silence du septième jour",
+   "kicker": "Jour 7",
+   "kind": "restore",
+   "intention": "Le repos est une technique.",
+   "focus": "Intégration",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 360,
+     "softSec": 234
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Allumer le feu",
+   "kicker": "Jour 8",
+   "kind": "practice",
+   "intention": "Pompes égales, visage calme.",
+   "focus": "Souffle de feu",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Sat Kriya — 7 minutes",
+   "kicker": "Jour 9",
+   "kind": "practice",
+   "intention": "Tu restes. Les bras brûlent. Le nombril continue.",
+   "focus": "Sat Kriya",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sufi",
+     "name": "Moulins soufis",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 420,
+     "softSec": 273
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Kriya Nabhi",
+   "kicker": "Jour 10",
+   "kind": "practice",
+   "intention": "Un nombril fort clarifie le mental.",
+   "focus": "Nabhi",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "life-nerve-both",
+     "name": "Nerf de vie, jambes tendues",
+     "durationSec": 60,
+     "softSec": 60
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "pump",
+     "name": "Pompe du plexus",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "frog",
+     "name": "Grenouille",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "crow",
+     "name": "Accroupi",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Ouvrir le cœur",
+   "kicker": "Jour 11",
+   "kind": "practice",
+   "intention": "Le cœur s’ouvre par le dos.",
+   "focus": "Sternum",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "shrugs",
+     "name": "Haussements d’épaules",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "bear",
+     "name": "Prise de l’ours",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "camel",
+     "name": "Chameau",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Poumons clairs",
+   "kicker": "Jour 12",
+   "kind": "practice",
+   "intention": "Élargir la cage, c’est donner de la place à l’esprit.",
+   "focus": "Poumons",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "side-bend",
+     "name": "Inclinaisons latérales",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "nadi",
+     "name": "Respiration alternée",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Champ magnétique",
+   "kicker": "Jour 13",
+   "kind": "practice",
+   "intention": "Bras dans l’espace, souffle dans le corps.",
+   "focus": "Énergie",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "archer",
+     "name": "Archer",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "third-eye",
+     "name": "Regard du troisième œil",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "week": 2,
+   "weekTitle": "Feu",
+   "title": "Repos du feu",
+   "kicker": "Jour 14",
+   "kind": "restore",
+   "intention": "Laisser refroidir. Le travail se dépose.",
+   "focus": "Intégration",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "nadi",
+     "name": "Respiration alternée",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 420,
+     "softSec": 273
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Troisième œil",
+   "kicker": "Jour 15",
+   "kind": "practice",
+   "intention": "Le regard intérieur est un repos précis.",
+   "focus": "Ajna",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "third-eye",
+     "name": "Regard du troisième œil",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "nadi",
+     "name": "Respiration alternée",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "med-breath",
+     "name": "Méditation du souffle",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Sat Kriya — 11 minutes",
+   "kicker": "Jour 16",
+   "kind": "practice",
+   "intention": "Onze minutes. Le corps discute, puis se tait.",
+   "focus": "Sat Kriya",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sufi",
+     "name": "Moulins soufis",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "cat-cow",
+     "name": "Chat-vache",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 660,
+     "softSec": 429
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Gorge claire",
+   "kicker": "Jour 17",
+   "kind": "practice",
+   "intention": "Dire vrai commence par vider la gorge.",
+   "focus": "Gorge",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "lion",
+     "name": "Souffle du lion",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "camel",
+     "name": "Chameau",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "bear",
+     "name": "Prise de l’ours",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Courage",
+   "kicker": "Jour 18",
+   "kind": "practice",
+   "intention": "Tenir la ligne du regard.",
+   "focus": "Volonté",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "archer",
+     "name": "Archer",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "crow",
+     "name": "Accroupi",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "third-eye",
+     "name": "Regard du troisième œil",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Foie et feu doux",
+   "kicker": "Jour 19",
+   "kind": "practice",
+   "intention": "Ce que tu n’assimiles pas, le mental le rumine.",
+   "focus": "Digestion",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sufi",
+     "name": "Moulins soufis",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 75,
+     "softSec": 49
+    },
+    {
+     "id": "frog",
+     "name": "Grenouille",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "bow",
+     "name": "Arc",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Système glandulaire",
+   "kicker": "Jour 20",
+   "kind": "practice",
+   "intention": "Kundalini travaille d’abord par les glandes.",
+   "focus": "Glandes",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "shrugs",
+     "name": "Haussements d’épaules",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "camel",
+     "name": "Chameau",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "week": 3,
+   "weekTitle": "Clarté",
+   "title": "Son courant",
+   "kicker": "Jour 21",
+   "kind": "restore",
+   "intention": "Le mantra porte quand le corps a déjà travaillé.",
+   "focus": "Nada",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 660,
+     "softSec": 429
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Sadhana du matin",
+   "kicker": "Jour 22",
+   "kind": "practice",
+   "intention": "Tu enchaînes sans négocier.",
+   "focus": "Série du matin",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "spinal-twist",
+     "name": "Torsion assise",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Sat Kriya — 15 minutes",
+   "kicker": "Jour 23",
+   "kind": "practice",
+   "intention": "Les bras sont l’autel. Le nombril est la flamme.",
+   "focus": "Sat Kriya",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sufi",
+     "name": "Moulins soufis",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 900,
+     "softSec": 585
+    },
+    {
+     "id": "baby",
+     "name": "Posture de l’enfant",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Élévation",
+   "kicker": "Jour 24",
+   "kind": "practice",
+   "intention": "Du coccyx au vertex, une seule ligne.",
+   "focus": "Canal central",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "cat-cow",
+     "name": "Chat-vache",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "bow",
+     "name": "Arc",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "third-eye",
+     "name": "Regard du troisième œil",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Onze minutes de souffle",
+   "kicker": "Jour 25",
+   "kind": "practice",
+   "intention": "Asseoir le souffle plus longtemps que l’agitation.",
+   "focus": "Méditation",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "box",
+     "name": "Respiration carrée",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "med-breath",
+     "name": "Méditation du souffle",
+     "durationSec": 660,
+     "softSec": 429
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Colonne de lumière",
+   "kicker": "Jour 26",
+   "kind": "practice",
+   "intention": "Chaque flexion prépare le canal.",
+   "focus": "Axe",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 150,
+     "softSec": 98
+    },
+    {
+     "id": "life-nerve",
+     "name": "Étirement du nerf de vie",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "cobra",
+     "name": "Cobra",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "camel",
+     "name": "Chameau",
+     "durationSec": 60,
+     "softSec": 39
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "third-eye",
+     "name": "Regard du troisième œil",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Pratique complète",
+   "kicker": "Jour 27",
+   "kind": "practice",
+   "intention": "Tout ce que le mois a enseigné, en une séance.",
+   "focus": "Synthèse",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "archer",
+     "name": "Archer",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 420,
+     "softSec": 273
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Long Sat Nam",
+   "kicker": "Jour 28",
+   "kind": "practice",
+   "intention": "Un seul mantra. Toute la pratique dedans.",
+   "focus": "Mantra",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 720,
+     "softSec": 468
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Intégration",
+   "kicker": "Jour 29",
+   "kind": "practice",
+   "intention": "Aujourd’hui tu simplifies.",
+   "focus": "Essentiel",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "med-breath",
+     "name": "Méditation du souffle",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "week": 4,
+   "weekTitle": "Maîtrise",
+   "title": "Clôture",
+   "kicker": "Jour 30",
+   "kind": "practice",
+   "intention": "Tu as tenu un mois. Salue.",
+   "focus": "Sadhana complète",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "spinal-twist",
+     "name": "Torsion assise",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "stretch-pose",
+     "name": "Posture d’étirement",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "ego",
+     "name": "Éradicateur d’ego",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 660,
+     "softSec": 429
+    },
+    {
+     "id": "satnama",
+     "name": "Méditation Sa Ta Na Ma",
+     "durationSec": 360,
+     "softSec": 234
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 300,
+     "softSec": 195
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  }
+ ],
+ "extras": {
+  "eveil": {
+   "day": 0,
+   "week": 1,
+   "weekTitle": "Hors programme",
+   "title": "Éveil",
+   "kicker": "7 min",
+   "kind": "practice",
+   "intention": "Colonne, puis un feu doux.",
+   "focus": "Éveil",
+   "exercises": [
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "cat-cow",
+     "name": "Chat-vache",
+     "durationSec": 70,
+     "softSec": 46
+    },
+    {
+     "id": "fire-sit",
+     "name": "Souffle de feu",
+     "durationSec": 40,
+     "softSec": 30
+    },
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 100,
+     "softSec": 65
+    }
+   ]
+  },
+  "anxiete": {
+   "day": 0,
+   "week": 1,
+   "weekTitle": "Hors programme",
+   "title": "Anxiété",
+   "kicker": "5 min",
+   "kind": "restore",
+   "intention": "Souffle long, puis Sat Nam.",
+   "focus": "Anxiété",
+   "exercises": [
+    {
+     "id": "long-deep",
+     "name": "Respiration longue et profonde",
+     "durationSec": 150,
+     "softSec": 98
+    },
+    {
+     "id": "tune-out",
+     "name": "Sat Nam",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 60,
+     "softSec": 39
+    }
+   ]
+  },
+  "sommeil": {
+   "day": 0,
+   "week": 1,
+   "weekTitle": "Hors programme",
+   "title": "Sommeil",
+   "kicker": "8 min",
+   "kind": "restore",
+   "intention": "L’expire s’allonge. Pas de feu.",
+   "focus": "Sommeil",
+   "exercises": [
+    {
+     "id": "long-deep",
+     "name": "Expiration allongée",
+     "durationSec": 360,
+     "softSec": 234
+    },
+    {
+     "id": "savasana",
+     "name": "Relaxation profonde",
+     "durationSec": 120,
+     "softSec": 78
+    }
+   ]
+  },
+  "serie": {
+   "day": 0,
+   "week": 1,
+   "weekTitle": "Hors programme",
+   "title": "Série complète",
+   "kicker": "20 min",
+   "kind": "practice",
+   "intention": "Flexions, torsion, cœur, épaules, nuque douce. Sat Kriya trois minutes. Ça ne coche pas le jour.",
+   "focus": "Série",
+   "exercises": [
+    {
+     "id": "tune-in",
+     "name": "Ouverture",
+     "durationSec": 90,
+     "softSec": 59
+    },
+    {
+     "id": "spinal-flex",
+     "name": "Flexion de la colonne",
+     "durationSec": 240,
+     "softSec": 156
+    },
+    {
+     "id": "spinal-twist",
+     "name": "Torsion assise",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "bear",
+     "name": "Prise de l’ours",
+     "durationSec": 180,
+     "softSec": 117
+    },
+    {
+     "id": "shrugs",
+     "name": "Haussements d’épaules",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "neck",
+     "name": "Cercles de cou",
+     "durationSec": 120,
+     "softSec": 78
+    },
+    {
+     "id": "sat-kriya",
+     "name": "Sat Kriya",
+     "durationSec": 180,
+     "softSec": 180
+    },
+    {
+     "id": "tune-out",
+     "name": "Fermeture",
+     "durationSec": 90,
+     "softSec": 59
+    }
+   ]
+  }
+ },
+ "exercises": {
+  "tune-in": {
+   "id": "tune-in",
+   "name": "Ouverture",
+   "aka": "Ong Namo Guru Dev Namo",
+   "breath": "mantra",
+   "mantra": "Ong Namo Guru Dev Namo",
+   "setup": "Assis, colonne longue. Mains au sternum, au cœur.",
+   "voice": "Ouverture. Ong Namo Guru Dev Namo. Je m’incline devant le sage en moi. Trois à sept fois. Mains au sternum. Contracte le cœur. Ong Namo Guru Dev Namo. Ong Namo Guru Dev Namo. Ong Namo Guru Dev Namo.",
+   "contract": "Contracter le cœur. Mains au sternum.",
+   "steps": [
+    "Ong Namo Guru Dev Namo. Je m’incline devant le sage en moi.",
+    "Trois à sept fois. Mains au sternum."
+   ]
+  },
+  "neck": {
+   "id": "neck",
+   "name": "Cercles de cou",
+   "breath": "long-deep",
+   "setup": "Assis, épaules immobiles.",
+   "voice": "Petits cercles de cou, menton vers la poitrine. Change de sens. Jamais en arrière forcé.",
+   "contract": "Épaules immobiles. Pas de force vers l’arrière.",
+   "steps": [
+    "Mouvement lent."
+   ]
+  },
+  "shrugs": {
+   "id": "shrugs",
+   "name": "Haussements d’épaules",
+   "breath": "long-deep",
+   "setup": "Assis, mains sur les cuisses.",
+   "voice": "Inspire, épaules vers les oreilles. Expire, laisse-les tomber.",
+   "contract": "Les épaules seules. Visage, mains et ventre lâches.",
+   "steps": [
+    "Visage relâché."
+   ]
+  },
+  "spinal-flex": {
+   "id": "spinal-flex",
+   "name": "Flexion de la colonne",
+   "aka": "Spinal Flex",
+   "breath": "long-deep",
+   "setup": "Assis, jambes tendues devant toi. Saisis les chevilles, ou les tibias. Épaules et visage relâchés.",
+   "voice": "Flexion de la colonne. Assis, jambes tendues devant toi. Saisis les chevilles, ou les tibias. Épaules et visage relâchés. Inspire : poitrine en avant, tête qui suit, dos long. Expire : dos rond, nombril qui rentre vers la colonne, épaules lâches. Mouvement fluide, sans forcer. Contracte le nombril à l’expire.",
+   "contract": "Contracter le nombril à l’expire. Épaules et visage lâches. Sans forcer.",
+   "steps": [
+    "Inspire : poitrine en avant, tête qui suit, dos long.",
+    "Expire : dos rond, nombril vers la colonne, épaules lâches."
+   ]
+  },
+  "cat-cow": {
+   "id": "cat-cow",
+   "name": "Chat-vache",
+   "breath": "long-deep",
+   "setup": "À quatre pattes, poignets sous les épaules.",
+   "voice": "À quatre pattes. Inspire, ventre vers le sol. Expire, dos rond.",
+   "contract": "À l’expire, nombril vers la colonne. À l’inspire, le ventre se lâche.",
+   "steps": [
+    "Coudes souples.",
+    "Respire par le nez."
+   ]
+  },
+  "long-deep": {
+   "id": "long-deep",
+   "name": "Respiration longue et profonde",
+   "breath": "long-deep",
+   "setup": "Assis, yeux clos.",
+   "voice": "Respiration longue. Ventre, côtes, clavicules. Silencieuse, par le nez.",
+   "contract": "Rien de serré. Le ventre s’ouvre, puis les côtes, puis les clavicules.",
+   "steps": [
+    "Le souffle est continu."
+   ]
+  },
+  "savasana": {
+   "id": "savasana",
+   "name": "Relaxation profonde",
+   "aka": "Shavasana",
+   "breath": "still",
+   "setup": "Allongé sur le dos, bras le long du corps, paumes vers le ciel.",
+   "voice": "Relaxation. Allongé sur le dos, bras le long du corps, paumes vers le ciel. Ferme les yeux. Ne dirige plus le souffle. Laisse le corps se reposer complètement.",
+   "contract": "Rien ne serre. Le corps se repose.",
+   "steps": [
+    "Ferme les yeux.",
+    "Ne dirige plus le souffle. Laisse le corps se reposer complètement."
+   ]
+  },
+  "tune-out": {
+   "id": "tune-out",
+   "name": "Fermeture",
+   "aka": "Long Time Sun · Sat Nam",
+   "breath": "mantra",
+   "mantra": "Sat Nam",
+   "setup": "Assis, mains au cœur. On chante Long Time Sun, puis trois longs Sat Nam.",
+   "voice": "On ferme avec Long Time Sun. May the long time sun shine upon you. All love surround you. And the pure light within you. Guide your way on. Inspire. Expire en chantant Saaaat, Naaam, encore plus long. Inspire. Saaaat. Naaam. Inspire. Saaaat. Naaam. Le dernier Nam jusqu’à la fin du souffle. Inspire, lève les bras, secoue les doigts. Expire, mains au cœur.",
+   "contract": "Trois longs Sat Nam, puis les mains au cœur.",
+   "steps": [
+    "May the long time sun shine upon you. All love surround you. And the pure light within you. Guide your way on.",
+    "Inspire. Expire : Saaaat, Naaam encore plus long. Trois fois. Dernier Nam jusqu’à la fin du souffle.",
+    "Inspire, lève les bras, secoue les doigts. Expire, mains au cœur."
+   ]
+  },
+  "spinal-twist": {
+   "id": "spinal-twist",
+   "name": "Torsion assise",
+   "breath": "long-deep",
+   "setup": "Mains sur les épaules, pouces derrière.",
+   "voice": "Mains sur les épaules. Inspire au centre. Expire, tourne. La tête suit le thorax.",
+   "contract": "Le nombril tourne avec le thorax. Le cou suit, il ne mène pas.",
+   "steps": [
+    "Bassin ancré.",
+    "Sans forcer le cou."
+   ]
+  },
+  "side-bend": {
+   "id": "side-bend",
+   "name": "Inclinaisons latérales",
+   "breath": "long-deep",
+   "setup": "Une main au sol, l’autre bras au-dessus de la tête.",
+   "voice": "Penche d’un côté, aisselle ouverte. Change de côté à mi-temps.",
+   "contract": "Le côté du ciel s’allonge. Le nombril reste au centre.",
+   "steps": [
+    "Grandis à l’inspire."
+   ]
+  },
+  "life-nerve": {
+   "id": "life-nerve",
+   "name": "Étirement du nerf de vie",
+   "breath": "long-deep",
+   "setup": "Une jambe tendue, l’autre pliée. Saisis le pied ou le tibia.",
+   "voice": "Étirement de la jambe. Allonge le dos. Ne tire pas sur le genou. Change de côté à mi-temps.",
+   "contract": "Genou de la jambe tendue verrouillé. Menton rentré. Tu tires depuis le nombril.",
+   "steps": [
+    "Penche depuis les hanches.",
+    "Change de côté à la moitié."
+   ]
+  },
+  "life-nerve-both": {
+   "id": "life-nerve-both",
+   "name": "Nerf de vie, jambes tendues",
+   "aka": "Life Nerve Stretch",
+   "breath": "long-deep",
+   "setup": "Les deux jambes tendues devant toi. Saisis les orteils, ou les tibias si tu n’arrives pas plus loin.",
+   "voice": "Life nerve. Les deux jambes tendues, genoux verrouillés. Flexion avant depuis le nombril. Le dos reste long.",
+   "contract": "Les deux genoux verrouillés. Menton rentré. Le nombril tire vers les cuisses, pas les épaules.",
+   "steps": [
+    "Inspire, colonne longue.",
+    "Expire, penche sans rebond."
+   ]
+  },
+  "stretch-pose": {
+   "id": "stretch-pose",
+   "name": "Posture d’étirement",
+   "aka": "Stretch Pose",
+   "breath": "fire",
+   "caution": "Évite en grossesse ou douleur lombaire aiguë. Plie les genoux si besoin.",
+   "setup": "Allongé sur le dos. Bras le long du corps, ou un peu vers les orteils. Regarde les orteils.",
+   "voice": "Posture d’étirement. Allongé sur le dos, bras le long du corps, ou un peu vers les orteils. Regarde les orteils. Souffle de feu : pompes rapides et courtes par le nez, le ventre pulse. Nombril collé. L’énergie reste dans la colonne. Respire vite et régulier pendant toute la durée.",
+   "contract": "Nombril collé. L’énergie reste dans la colonne.",
+   "steps": [
+    "Pompes rapides et courtes par le nez. Le ventre pulse.",
+    "Vite et régulier, pendant toute la durée."
+   ]
+  },
+  "frog": {
+   "id": "frog",
+   "name": "Grenouille",
+   "breath": "long-deep",
+   "setup": "Accroupi sur la pointe des pieds, talons décollés, orteils vers l’extérieur, genoux ouverts. Mains au sol, bras tendus, tête haute.",
+   "voice": "Grenouille. Accroupi sur la pointe des pieds, talons décollés, orteils vers l’extérieur, genoux ouverts. Mains au sol, bras tendus, tête haute. Inspire : tends les jambes, les fesses montent, tête vers les genoux. Expire : reviens accroupi, tête haute. Un aller-retour, une grenouille. Contracte le nombril.",
+   "contract": "Contracte le nombril. Rythme fluide avec le souffle.",
+   "steps": [
+    "Inspire : tends les jambes, fesses montent, tête vers les genoux. Mains au sol.",
+    "Expire : reviens accroupi, tête haute. Un aller-retour = 1 grenouille."
+   ]
+  },
+  "baby": {
+   "id": "baby",
+   "name": "Posture de l’enfant",
+   "breath": "long-deep",
+   "setup": "Fesses vers les talons, front au sol. Bras le long du corps, ou tendus devant toi.",
+   "voice": "Posture de l’enfant. Fesses vers les talons, front au sol. Bras le long du corps, ou tendus devant toi. Lâche complètement le bas du dos et les épaules. Si les genoux gênent, écarte-les un peu, ou place une couverture entre les fesses et les talons. Respiration naturelle, profonde.",
+   "contract": "Lâche le bas du dos et les épaules. Respiration naturelle, profonde.",
+   "steps": [
+    "Si les genoux gênent, écarte-les un peu, ou glisse une couverture entre les fesses et les talons.",
+    "Le souffle est naturel et profond."
+   ]
+  },
+  "rock": {
+   "id": "rock",
+   "name": "Posture du roc",
+   "breath": "long-deep",
+   "setup": "Assis sur les talons, dos long et droit. Mains sur les cuisses. Le poids sur les deux tibias.",
+   "voice": "Posture du roc. Assis sur les talons, dos long et droit, mains sur les cuisses. Le poids est réparti sur les deux tibias. Si les genoux parlent, place un coussin entre les fesses et les talons. Reste immobile. Respiration longue et profonde.",
+   "contract": "Reste immobile. Respiration longue et profonde.",
+   "steps": [
+    "Si les genoux parlent, un coussin entre les fesses et les talons.",
+    "Le souffle est long et profond."
+   ]
+  },
+  "fire-sit": {
+   "id": "fire-sit",
+   "name": "Souffle de feu",
+   "breath": "fire",
+   "caution": "Pas en grossesse. Stoppe si étourdissement.",
+   "setup": "Assis, mains en gyan mudra.",
+   "voice": "Souffle de feu. Pompes rapides par le nez. Le visage reste calme. Seul le ventre travaille.",
+   "contract": "Seul le nombril pompe. Anus, fessiers et visage restent lâches.",
+   "steps": [
+    "Termine par une longue expiration."
+   ]
+  },
+  "box": {
+   "id": "box",
+   "name": "Respiration carrée",
+   "breath": "box",
+   "setup": "Assis, mains en gyan mudra.",
+   "voice": "Respiration carrée. Inspire quatre. Retiens quatre. Expire quatre. Vide quatre.",
+   "contract": "Poumons pleins : menton rentré. Poumons vides : racine légère, anus et nombril, sans forcer.",
+   "steps": [
+    "Si quatre est long, passe à trois."
+   ]
+  },
+  "sat-kriya": {
+   "id": "sat-kriya",
+   "name": "Sat Kriya",
+   "breath": "sat-kriya",
+   "mantra": "Sat Nam",
+   "caution": "Pas pendant les règles abondantes ni la grossesse.",
+   "setup": "Assis sur les talons. Bras tendus, index collés vers le ciel.",
+   "voice": "Sat Kriya. Bras tendus, index vers le ciel. Sur Sat, contracte le nombril. Sur Nam, relâche.",
+   "contract": "Sur Sat : nombril, sexe et anus vers l’intérieur. Sur Nam : relâche le nombril. Les bras ne bougent pas.",
+   "steps": [
+    "Yeux clos, regard au troisième œil.",
+    "Les bras restent."
+   ]
+  },
+  "cobra": {
+   "id": "cobra",
+   "name": "Cobra",
+   "breath": "long-deep",
+   "setup": "Ventre au sol, paumes sous les épaules.",
+   "voice": "Cobra. Ouvre le sternum. Épaules loin des oreilles. Pubis ancré.",
+   "contract": "Pubis et dessus des pieds au sol. Fessiers légèrement serrés. Épaules loin des oreilles.",
+   "steps": [
+    "Coudes souples."
+   ]
+  },
+  "satnama": {
+   "id": "satnama",
+   "name": "Méditation Sa Ta Na Ma",
+   "breath": "mantra",
+   "mantra": "Sa Ta Na Ma",
+   "setup": "Pouce sur index, majeur, annulaire, auriculaire.",
+   "voice": "Sa, Ta, Na, Ma. Pouce sur chaque doigt. À voix haute, puis chuchoté, puis en silence.",
+   "contract": "Verrou du cou. Les doigts bougent. Le reste du corps ne bouge pas.",
+   "steps": [
+    "Regard au troisième œil."
+   ]
+  },
+  "ego": {
+   "id": "ego",
+   "name": "Éradicateur d’ego",
+   "breath": "fire",
+   "caution": "Arrête si vertige. Pas en grossesse ni hypertension non suivie.",
+   "setup": "Bras à soixante degrés, pouces relevés, poings fermés.",
+   "voice": "Bras ouverts, pouces vers le ciel. Souffle de feu. Épaules basses. Arrête si la tête tourne.",
+   "contract": "Épaules basses pendant le feu. À la fin : inspire, verrou du cou, diaphragme, puis racine.",
+   "steps": [
+    "Visage calme.",
+    "À la fin, inspire, serre, expire, ramène les mains."
+   ]
+  },
+  "sufi": {
+   "id": "sufi",
+   "name": "Moulins soufis",
+   "breath": "long-deep",
+   "setup": "Assis, mains sur les genoux. Le bassin tourne.",
+   "voice": "Le bassin dessine des cercles. Le nombril mène. Change de direction à mi-temps.",
+   "contract": "Le nombril trace le cercle. Épaules tranquilles.",
+   "steps": [
+    "Inspire devant, expire derrière."
+   ]
+  },
+  "pump": {
+   "id": "pump",
+   "name": "Pompe du plexus",
+   "breath": "fire",
+   "setup": "Allongé, genoux pliés, mains derrière la tête, épaules décollées.",
+   "voice": "Genoux pliés, mains derrière la tête. Épaules décollées. Souffle de feu. Ne tire pas sur le cou.",
+   "contract": "Nombril vers la colonne. Lombaires au sol. Le cou ne tire pas.",
+   "steps": [
+    "Nombril vers la colonne."
+   ]
+  },
+  "crow": {
+   "id": "crow",
+   "name": "Accroupi",
+   "breath": "fire",
+   "setup": "Pieds écartés, genoux ouverts, mains en prière.",
+   "voice": "Accroupi, genoux ouverts. Colonne longue. Souffle de feu.",
+   "contract": "Nombril vers la colonne à chaque pompe. Genoux ouverts, visage calme.",
+   "steps": [
+    "Talons au sol si possible."
+   ]
+  },
+  "bear": {
+   "id": "bear",
+   "name": "Prise de l’ours",
+   "breath": "long-deep",
+   "setup": "Doigts croisés à hauteur du cœur, paumes opposées.",
+   "voice": "Doigts entrelacés au cœur. Inspire, tire, ouvre la poitrine. Expire, relâche.",
+   "contract": "À l’inspire, omoplates l’une vers l’autre. Cou long, épaules basses.",
+   "steps": [
+    "Coudes dans le même plan."
+   ]
+  },
+  "camel": {
+   "id": "camel",
+   "name": "Chameau",
+   "breath": "long-deep",
+   "setup": "À genoux, mains au bas du dos ou sur les talons.",
+   "voice": "Chameau. Bassin vers l’avant. Ouvre la gorge sans casser le cou.",
+   "contract": "Cuisses verticales, fessiers engagés, bassin poussé vers l’avant. Gorge ouverte, pas cassée.",
+   "steps": [
+    "Reviens lentement."
+   ]
+  },
+  "nadi": {
+   "id": "nadi",
+   "name": "Respiration alternée",
+   "aka": "Nadi Shodhana",
+   "breath": "long-deep",
+   "setup": "Pouce et annulaire ferment tour à tour les narines.",
+   "voice": "Ferme une narine. Inspire à gauche, expire à droite. Puis l’inverse. Rythme égal.",
+   "contract": "Verrou du cou. Épaules basses. La main qui ferme reste légère.",
+   "steps": [
+    "Épaules basses."
+   ]
+  },
+  "archer": {
+   "id": "archer",
+   "name": "Archer",
+   "breath": "long-deep",
+   "setup": "Fente. Un bras tendu, l’autre tire la corde à la joue.",
+   "voice": "Archer. Fente stable. Un bras tendu, l’autre tire la corde. Change de côté à mi-temps.",
+   "contract": "Cuisse avant ferme. Nombril rentré. Le regard part au-delà de l’index.",
+   "steps": [
+    "Regard au-delà de l’index.",
+    "Change de côté à la moitié."
+   ]
+  },
+  "third-eye": {
+   "id": "third-eye",
+   "name": "Regard du troisième œil",
+   "breath": "long-deep",
+   "setup": "Yeux clos, globes légèrement levés entre les sourcils.",
+   "voice": "Yeux clos. Regard entre les sourcils. Respiration longue. Sans forcer.",
+   "contract": "Verrou du cou léger. Le regard tire vers le point, le front ne se plisse pas.",
+   "steps": [
+    "Si une pression vient, relâche le regard."
+   ]
+  },
+  "med-breath": {
+   "id": "med-breath",
+   "name": "Méditation du souffle",
+   "breath": "long-deep",
+   "setup": "Assis, immobile, gyan mudra.",
+   "voice": "Immobile. Sens l’air à l’entrée des narines. Quand l’esprit part, reviens-y.",
+   "contract": "Verrou du cou léger. Mains, épaules et ventre immobiles.",
+   "steps": [
+    "Sans drame."
+   ]
+  },
+  "lion": {
+   "id": "lion",
+   "name": "Souffle du lion",
+   "breath": "still",
+   "setup": "Assis sur les talons, doigts écartés.",
+   "voice": "Inspire par le nez. Expire par la bouche, langue sortie. Haaa.",
+   "contract": "À l’expire, gorge, langue et visage s’ouvrent. Rien ne reste serré.",
+   "steps": [
+    "Relâche le visage entre les cycles."
+   ]
+  },
+  "bow": {
+   "id": "bow",
+   "name": "Arc",
+   "breath": "long-deep",
+   "caution": "Évite si douleur lombaire aiguë.",
+   "setup": "Ventre au sol, saisis les chevilles.",
+   "voice": "Arc. Saisis les chevilles. Soulève thorax et cuisses.",
+   "contract": "Cuisses et thorax montent ensemble. Le nombril reste vers le sol.",
+   "steps": [
+    "Respire dans le ventre."
+   ]
+  },
+  "tune-out (Sat Nam)": {
+   "id": "tune-out",
+   "name": "Sat Nam",
+   "aka": "Long Time Sun · Sat Nam",
+   "breath": "mantra",
+   "mantra": "Sat Nam",
+   "setup": "Assis. Trois longs Sat Nam, puis l’espace entre les sons.",
+   "voice": "On ferme avec Long Time Sun. May the long time sun shine upon you. All love surround you. And the pure light within you. Guide your way on. Inspire. Expire en chantant Saaaat, Naaam, encore plus long. Inspire. Saaaat. Naaam. Inspire. Saaaat. Naaam. Le dernier Nam jusqu’à la fin du souffle. Inspire, lève les bras, secoue les doigts. Expire, mains au cœur.",
+   "contract": "Trois longs Sat Nam, puis les mains au cœur.",
+   "steps": [
+    "May the long time sun shine upon you. All love surround you. And the pure light within you. Guide your way on.",
+    "Inspire. Expire : Saaaat, Naaam encore plus long. Trois fois. Dernier Nam jusqu’à la fin du souffle.",
+    "Inspire, lève les bras, secoue les doigts. Expire, mains au cœur."
+   ]
+  },
+  "long-deep (Expiration allongée)": {
+   "id": "long-deep",
+   "name": "Expiration allongée",
+   "breath": "long-deep",
+   "setup": "Allongé ou assis. L’expire dure le double.",
+   "voice": "Respiration longue. Ventre, côtes, clavicules. Silencieuse, par le nez.",
+   "contract": "Rien de serré. Le ventre s’ouvre, puis les côtes, puis les clavicules.",
+   "steps": [
+    "Le souffle est continu."
+   ],
+   "inSec": 4,
+   "outSec": 8
+  }
+ },
+ "bandhas": [
+  {
+   "id": "root",
+   "name": "Racine",
+   "muscle": "Anus, périnée, sexe. Tire vers le haut."
+  },
+  {
+   "id": "navel",
+   "name": "Nombril",
+   "muscle": "Ventre contre la colonne, puis sous les côtes."
+  },
+  {
+   "id": "neck",
+   "name": "Cou",
+   "muscle": "Menton rentré, sternum haut."
+  }
+ ],
+ "contractions": {
+  "tune-in": {
+   "on": [
+    "neck"
+   ],
+   "when": "Contracter le cœur. Mains au sternum. Le reste reste souple."
+  },
+  "tune-out": {
+   "on": [
+    "neck"
+   ],
+   "when": "Les bras montent, puis les mains reviennent au cœur."
+  },
+  "savasana": {
+   "on": [],
+   "when": "Rien ne serre. Ne dirige plus le souffle. Le corps se repose."
+  },
+  "spinal-flex": {
+   "on": [
+    "navel"
+   ],
+   "when": "Contracter le nombril à l’expire. Épaules et visage lâches. Sans forcer."
+  },
+  "cat-cow": {
+   "on": [
+    "navel"
+   ],
+   "when": "À l’expire, nombril vers la colonne. À l’inspire, le ventre se lâche et l’énergie continue de monter."
+  },
+  "life-nerve": {
+   "on": [
+    "navel",
+    "neck"
+   ],
+   "when": "Tu tires depuis le nombril, pas les épaules. Menton rentré. Genou tendu verrouillé."
+  },
+  "life-nerve-both": {
+   "on": [
+    "navel",
+    "neck"
+   ],
+   "when": "Les deux genoux verrouillés. Le nombril tire vers les cuisses et vers le haut."
+  },
+  "spinal-twist": {
+   "on": [
+    "navel",
+    "neck"
+   ],
+   "when": "Le nombril tourne avec le thorax et monte. Le cou suit, il ne mène pas."
+  },
+  "stretch-pose": {
+   "on": [
+    "navel"
+   ],
+   "when": "Nombril collé. L’énergie reste dans la colonne. Pompes rapides par le nez, le ventre pulse."
+  },
+  "ego": {
+   "on": [
+    "navel"
+   ],
+   "when": "Pendant le feu, seul le nombril pompe. À la fin : inspire, racine, puis nombril, puis cou."
+  },
+  "sat-kriya": {
+   "on": [
+    "root",
+    "navel",
+    "neck"
+   ],
+   "when": "Sur Sat : anus, sexe et nombril vers le haut. Sur Nam : relâche le nombril. Le cou reste."
+  },
+  "frog": {
+   "on": [
+    "navel"
+   ],
+   "when": "Contracte le nombril. Inspire, les jambes se tendent. Expire, tu reviens accroupi, tête haute."
+  },
+  "baby": {
+   "on": [],
+   "when": "Rien ne serre. Lâche le bas du dos et les épaules. Respiration naturelle, profonde."
+  },
+  "shrugs": {
+   "on": [],
+   "when": "Les épaules seules. Visage, mains et ventre lâches."
+  },
+  "neck": {
+   "on": [],
+   "when": "Épaules immobiles. Pas de force vers l’arrière."
+  },
+  "sufi": {
+   "on": [
+    "navel"
+   ],
+   "when": "Le nombril trace le cercle et fait monter. Les épaules ne bougent pas."
+  },
+  "cobra": {
+   "on": [
+    "navel"
+   ],
+   "when": "Pubis au sol, fessiers légèrement serrés. Le nombril reste vers la colonne."
+  },
+  "bow": {
+   "on": [
+    "navel"
+   ],
+   "when": "Thorax et cuisses montent ensemble. Le nombril reste vers le sol."
+  },
+  "camel": {
+   "on": [],
+   "when": "Fessiers engagés, bassin vers l’avant. La gorge s’ouvre, on ne casse pas le cou."
+  },
+  "archer": {
+   "on": [
+    "navel"
+   ],
+   "when": "Nombril rentré. Cuisse avant ferme. Le regard part au-delà de la main."
+  },
+  "bear": {
+   "on": [
+    "neck"
+   ],
+   "when": "À l’inspire, omoplates l’une vers l’autre. Cou long, épaules basses."
+  },
+  "nadi": {
+   "on": [
+    "neck"
+   ],
+   "when": "Verrou du cou. La main sur le nez reste légère."
+  },
+  "box": {
+   "on": [
+    "neck",
+    "root"
+   ],
+   "when": "Poumons pleins : menton rentré. Poumons vides : racine légère, anus et nombril."
+  },
+  "long-deep": {
+   "on": [],
+   "when": "Rien de serré. Le ventre s’ouvre, puis les côtes, puis les clavicules."
+  },
+  "fire-sit": {
+   "on": [
+    "navel"
+   ],
+   "when": "Seul le nombril pompe. Anus, fessiers et visage lâches, sinon l’énergie bloque en bas."
+  },
+  "satnama": {
+   "on": [
+    "neck"
+   ],
+   "when": "Verrou du cou. Les doigts bougent, le reste ne bouge pas."
+  },
+  "third-eye": {
+   "on": [
+    "neck"
+   ],
+   "when": "Cou léger. Le regard tire vers le haut de la colonne, le front ne se plisse pas."
+  },
+  "lion": {
+   "on": [],
+   "when": "À l’expire tout s’ouvre : gorge, langue, visage."
+  },
+  "crow": {
+   "on": [
+    "navel"
+   ],
+   "when": "À chaque pompe, nombril vers la colonne. Genoux ouverts."
+  },
+  "pump": {
+   "on": [
+    "navel"
+   ],
+   "when": "Nombril vers la colonne. Lombaires au sol. Le cou ne tire pas."
+  },
+  "side-bend": {
+   "on": [
+    "navel"
+   ],
+   "when": "Le nombril reste au centre pendant que le côté du ciel s’allonge."
+  },
+  "rock": {
+   "on": [],
+   "when": "Rien ne serre. Dos long, immobile. Respiration longue et profonde."
+  },
+  "med-breath": {
+   "on": [
+    "neck"
+   ],
+   "when": "Cou léger. Mains, épaules et ventre immobiles."
+  }
+ },
+ "breathCues": {
+  "tune-in": [
+   "Mains au sternum. Contracter le cœur.",
+   "Ong Namo Guru Dev Namo."
+  ],
+  "tune-out": [
+   "Lève les bras, secoue les doigts.",
+   "Mains au cœur."
+  ],
+  "savasana": [
+   "Ne dirige plus le souffle.",
+   "Le corps se repose complètement."
+  ],
+  "spinal-flex": [
+   "Poitrine en avant, tête qui suit, dos long.",
+   "Dos rond, nombril vers la colonne, épaules lâches."
+  ],
+  "cat-cow": [
+   "Inspire — ventre vers le sol",
+   "Expire — dos rond"
+  ],
+  "life-nerve": [
+   "Inspire — dos long",
+   "Expire — penche sur la jambe"
+  ],
+  "life-nerve-both": [
+   "Inspire — jambes tendues",
+   "Expire — penche vers les pieds"
+  ],
+  "spinal-twist": [
+   "Inspire — au centre",
+   "Expire — tourne le thorax"
+  ],
+  "stretch-pose": [
+   "Pompes rapides par le nez, le ventre pulse.",
+   "Nombril collé. L’énergie reste dans la colonne."
+  ],
+  "ego": [
+   "Pouces vers le ciel",
+   "Épaules basses"
+  ],
+  "sat-kriya": [
+   "Nam — relâche le nombril",
+   "Sat — nombril, sexe, anus"
+  ],
+  "frog": [
+   "Tends les jambes, fesses montent, tête vers les genoux. Mains au sol.",
+   "Reviens accroupi, tête haute."
+  ],
+  "baby": [
+   "Lâche le bas du dos et les épaules.",
+   "Respiration naturelle, profonde."
+  ],
+  "shrugs": [
+   "Inspire — épaules aux oreilles",
+   "Expire — laisse tomber"
+  ],
+  "bear": [
+   "Inspire — ouvre la poitrine",
+   "Expire — ramène les coudes"
+  ],
+  "nadi": [
+   "Inspire — une narine fermée",
+   "Expire — l’autre narine"
+  ],
+  "box": [
+   "Inspire — le ventre s’ouvre",
+   "Expire — le ventre se vide"
+  ],
+  "long-deep": [
+   "Inspire — ventre, côtes, clavicules",
+   "Expire — sans serrer"
+  ],
+  "fire-sit": [
+   "Le nombril sort",
+   "Le nombril rentre"
+  ],
+  "satnama": [
+   "Inspire — pouce sur le doigt",
+   "Expire — le corps reste"
+  ],
+  "third-eye": [
+   "Inspire — regard entre les sourcils",
+   "Expire — front détendu"
+  ],
+  "lion": [
+   "Inspire par le nez",
+   "Expire — langue sortie"
+  ],
+  "crow": [
+   "Accroupi, colonne longue",
+   "Nombril qui pompe"
+  ],
+  "pump": [
+   "Épaules décollées",
+   "Nombril vers la colonne"
+  ],
+  "rock": [
+   "Dos long, mains sur les cuisses.",
+   "Immobile. Souffle long et profond."
+  ],
+  "med-breath": [
+   "Immobile",
+   "Sens l’air aux narines"
+  ],
+  "cobra": [
+   "Inspire — ouvre la poitrine",
+   "Expire — redescends"
+  ],
+  "bow": [
+   "Inspire — thorax et cuisses",
+   "Expire — repose un peu"
+  ],
+  "camel": [
+   "Inspire — penche en arrière",
+   "Expire — reviens"
+  ],
+  "archer": [
+   "Inspire — bras tendu",
+   "Expire — tiens la fente"
+  ],
+  "neck": [
+   "Le menton tourne",
+   "Le menton tourne"
+  ],
+  "sufi": [
+   "Le bassin tourne",
+   "Le bassin tourne"
+  ],
+  "side-bend": [
+   "Inspire — grandis",
+   "Expire — penche"
+  ]
+ },
+ "stillPoses": {
+  "tune-in": [
+   {
+    "src": "/poses/tune-in.jpg",
+    "alt": "Ouverture, mains au sternum",
+    "line": "Mains au sternum. Contracter le cœur."
+   }
+  ],
+  "tune-out": [
+   {
+    "src": "/poses/tune-in.jpg",
+    "alt": "Fermeture, mains au cœur",
+    "line": "Mains au cœur."
+   }
+  ],
+  "neck": [
+   {
+    "src": "/poses/neck1.jpg",
+    "alt": "Oreille vers l’épaule gauche",
+    "line": "Oreille vers l’épaule gauche. Menton de niveau."
+   },
+   {
+    "src": "/poses/neck2.jpg",
+    "alt": "Oreille vers l’épaule droite",
+    "line": "Oreille vers l’épaule droite. Menton de niveau."
+   }
+  ],
+  "shrugs": [
+   {
+    "src": "/poses/shoulders-down.jpg",
+    "alt": "Épaules relâchées, mains sur les genoux",
+    "line": "Inspire : épaules vers les oreilles. Expire : elles tombent. Mains sur les genoux."
+   }
+  ],
+  "spinal-flex": [
+   {
+    "src": "/poses/flex1.jpg",
+    "alt": "Inspire, mains aux chevilles, poitrine en avant",
+    "line": "Poitrine en avant, tête qui suit, dos long."
+   },
+   {
+    "src": "/poses/flex2.jpg",
+    "alt": "Colonne longue, épaules basses",
+    "line": "Poitrine en avant, tête qui suit, dos long."
+   },
+   {
+    "src": "/poses/flex3.jpg",
+    "alt": "Expire, le dos commence à s’arrondir",
+    "line": "Dos rond, nombril vers la colonne, épaules lâches."
+   },
+   {
+    "src": "/poses/flex4.jpg",
+    "alt": "Dos rond, menton vers la gorge",
+    "line": "Dos rond, nombril vers la colonne, épaules lâches."
+   }
+  ],
+  "cat-cow": [
+   {
+    "src": "/poses/cow.jpg",
+    "alt": "Ventre bas, regard devant",
+    "line": "Inspire — ventre vers le sol. Le regard reste devant."
+   },
+   {
+    "src": "/poses/cat.jpg",
+    "alt": "Dos rond à quatre pattes",
+    "line": "Expire — dos rond."
+   }
+  ],
+  "long-deep": [
+   {
+    "src": "/poses/breath-sit.jpg",
+    "alt": "Assis, colonne longue",
+    "line": "Colonne longue. Mains sur les genoux."
+   }
+  ],
+  "savasana": [
+   {
+    "src": "/poses/savasana.jpg",
+    "alt": "Allongé sur le tapis, paumes vers le ciel",
+    "line": "Allongé, paumes vers le ciel. Yeux fermés."
+   }
+  ],
+  "fire-sit": [
+   {
+    "src": "/poses/breath-sit.jpg",
+    "alt": "Assis, souffle de feu",
+    "line": "Seul le nombril pompe. Le visage reste calme."
+   }
+  ]
+ },
+ "poseFrames": {
+  "tune-in": [
+   "easy",
+   "easy",
+   "easy",
+   "easy"
+  ],
+  "tune-out": [
+   "armsup",
+   "armsup",
+   "easy",
+   "easy"
+  ],
+  "savasana": [
+   "save",
+   "save",
+   "save",
+   "save"
+  ],
+  "spinal-flex": [
+   "flex1",
+   "flex2",
+   "flex3",
+   "flex4"
+  ],
+  "cat-cow": [
+   "cow",
+   "table",
+   "catmid",
+   "cat"
+  ],
+  "life-nerve": [
+   "life",
+   "lifehalf",
+   "life34",
+   "lifefold"
+  ],
+  "life-nerve-both": [
+   "legs",
+   "bothhalf",
+   "both34",
+   "fold"
+  ],
+  "spinal-twist": [
+   "twistc",
+   "twistq",
+   "twistmid",
+   "twistl"
+  ],
+  "stretch-pose": [
+   "stretch",
+   "stretch",
+   "stretch",
+   "stretch"
+  ],
+  "ego": [
+   "ego",
+   "ego",
+   "ego",
+   "ego"
+  ],
+  "sat-kriya": [
+   "sat",
+   "sat",
+   "sat",
+   "sat"
+  ],
+  "frog": [
+   "frogup",
+   "frogmid",
+   "frog",
+   "frog"
+  ],
+  "baby": [
+   "baby",
+   "baby",
+   "baby",
+   "baby"
+  ],
+  "shrugs": [
+   "shrug",
+   "shrugmid",
+   "sit",
+   "sit"
+  ],
+  "neck": [
+   "sit",
+   "neckdown",
+   "neckside",
+   "neckr"
+  ],
+  "sufi": [
+   "sit",
+   "sufif",
+   "sufis",
+   "sufib"
+  ],
+  "cobra": [
+   "cobra",
+   "cobralow",
+   "prone",
+   "prone"
+  ],
+  "bow": [
+   "bow",
+   "bow",
+   "prone",
+   "prone"
+  ],
+  "camel": [
+   "camel",
+   "camel",
+   "rock",
+   "rock"
+  ],
+  "archer": [
+   "archer",
+   "archer",
+   "archer",
+   "archer"
+  ],
+  "bear": [
+   "bear",
+   "bear",
+   "sit",
+   "sit"
+  ],
+  "nadi": [
+   "nadi",
+   "nadi",
+   "nadi",
+   "nadi"
+  ],
+  "box": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ],
+  "long-deep": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ],
+  "fire-sit": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ],
+  "satnama": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ],
+  "third-eye": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ],
+  "lion": [
+   "rock",
+   "rock",
+   "lion",
+   "lion"
+  ],
+  "crow": [
+   "crow",
+   "crow",
+   "crow",
+   "crow"
+  ],
+  "pump": [
+   "pump",
+   "pump",
+   "pump",
+   "pump"
+  ],
+  "side-bend": [
+   "sideup",
+   "sideup",
+   "side",
+   "side"
+  ],
+  "rock": [
+   "rock",
+   "rock",
+   "rock",
+   "rock"
+  ],
+  "med-breath": [
+   "mudra",
+   "mudra",
+   "mudra",
+   "mudra"
+  ]
+ },
+ "poseFiles": {
+  "easy": "/poses/easy.jpg",
+  "arch": "/poses/arch.jpg",
+  "round": "/poses/round.jpg",
+  "cow": "/poses/cow.jpg",
+  "cat": "/poses/cat.jpg",
+  "save": "/poses/savasana.jpg",
+  "rock": "/poses/rock.jpg",
+  "baby": "/poses/baby.jpg",
+  "legs": "/poses/legs.jpg",
+  "fold": "/poses/fold.jpg",
+  "life": "/poses/life.jpg",
+  "lifefold": "/poses/lifefold.jpg",
+  "twistc": "/poses/twistc.jpg",
+  "twistl": "/poses/twistl.jpg",
+  "stretch": "/poses/stretch.jpg",
+  "ego": "/poses/ego.jpg",
+  "armsup": "/poses/armsup.jpg",
+  "sat": "/poses/satheel.jpg",
+  "frog": "/poses/frog.jpg",
+  "frogup": "/poses/frogup.jpg",
+  "cobra": "/poses/cobra.jpg",
+  "side": "/poses/side.jpg",
+  "shrug": "/poses/shrug.jpg",
+  "sit": "/poses/sit.jpg",
+  "prone": "/poses/prone.jpg",
+  "camel": "/poses/camel.jpg",
+  "bow": "/poses/bow.jpg",
+  "archer": "/poses/archer.jpg",
+  "bear": "/poses/bear.jpg",
+  "nadi": "/poses/nadi.jpg",
+  "mudra": "/poses/mudra.jpg",
+  "lion": "/poses/lion.jpg",
+  "crow": "/poses/crow.jpg",
+  "pump": "/poses/pump.jpg",
+  "neckdown": "/poses/neckdown.jpg",
+  "neckside": "/poses/neckside.jpg",
+  "sufif": "/poses/sufif.jpg",
+  "sufis": "/poses/sufis.jpg",
+  "sufib": "/poses/sufib.jpg",
+  "flexneu": "/poses/flexneu.jpg",
+  "flexhalf": "/poses/flexhalf.jpg",
+  "flexin": "/poses/flexin.jpg",
+  "flexmid": "/poses/flexmid.jpg",
+  "flex1": "/poses/flex1.jpg",
+  "flex2": "/poses/flex2.jpg",
+  "flex3": "/poses/flex3.jpg",
+  "flex4": "/poses/flex4.jpg",
+  "table": "/poses/table.jpg",
+  "catmid": "/poses/catmid.jpg",
+  "lifehalf": "/poses/lifehalf.jpg",
+  "life34": "/poses/life34.jpg",
+  "bothhalf": "/poses/bothhalf.jpg",
+  "both34": "/poses/both34.jpg",
+  "twistq": "/poses/twistq.jpg",
+  "twistmid": "/poses/twistmid.jpg",
+  "frogmid": "/poses/frogmid.jpg",
+  "neckr": "/poses/neckr.jpg",
+  "shrugmid": "/poses/shrugmid.jpg",
+  "sideup": "/poses/sideup.jpg",
+  "cobralow": "/poses/cobralow.jpg"
+ },
+ "voice": {
+  "files": [
+   "archer.mp3",
+   "bear.mp3",
+   "bow.mp3",
+   "box.mp3",
+   "c-archer.mp3",
+   "c-bear.mp3",
+   "c-bow.mp3",
+   "c-box.mp3",
+   "c-camel.mp3",
+   "c-cat-cow.mp3",
+   "c-cobra.mp3",
+   "c-crow.mp3",
+   "c-ego.mp3",
+   "c-fire-sit.mp3",
+   "c-life-nerve-both.mp3",
+   "c-life-nerve.mp3",
+   "c-lion.mp3",
+   "c-long-deep.mp3",
+   "c-med-breath.mp3",
+   "c-nadi.mp3",
+   "c-neck.mp3",
+   "c-pump.mp3",
+   "c-sat-kriya.mp3",
+   "c-satnama.mp3",
+   "c-shrugs.mp3",
+   "c-side-bend.mp3",
+   "c-spinal-twist.mp3",
+   "c-sufi.mp3",
+   "c-third-eye.mp3",
+   "camel.mp3",
+   "cat-cow.mp3",
+   "change-cote.mp3",
+   "change-direction.mp3",
+   "change-sens.mp3",
+   "cobra.mp3",
+   "crow.mp3",
+   "ego.mp3",
+   "empty.mp3",
+   "expire.mp3",
+   "fire-sit.mp3",
+   "hello.mp3",
+   "hold.mp3",
+   "inspire.mp3",
+   "lab-box.mp3",
+   "lab-fire.mp3",
+   "lab-long.mp3",
+   "lab-sat.mp3",
+   "life-nerve-both.mp3",
+   "life-nerve.mp3",
+   "lion.mp3",
+   "long-deep.mp3",
+   "med-breath.mp3",
+   "nadi.mp3",
+   "nam.mp3",
+   "neck.mp3",
+   "ong.mp3",
+   "pump.mp3",
+   "sat-kriya.mp3",
+   "sat.mp3",
+   "satnama.mp3",
+   "shrugs.mp3",
+   "side-bend.mp3",
+   "spinal-twist.mp3",
+   "sufi.mp3",
+   "third-eye.mp3",
+   "wahe.mp3"
+  ],
+  "exercisesWithoutRecording": [
+   "tune-in",
+   "spinal-flex",
+   "savasana",
+   "tune-out",
+   "stretch-pose",
+   "frog",
+   "baby",
+   "rock"
+  ],
+  "fallback": "speechSynthesis fr-CA, débit 0.88"
+ },
+ "renderedPages": {
+  "aujourdhui": {
+   "url": "/",
+   "text": "Sadhana\n\nJour 1 · 0 / 30\n\nPremière colonne\n\n16 min\n\nCommencer le jour\n\nTu t’assieds, tu respires, tu bouges la colonne.\n\nÉveil\n7 min\nAnxiété\n5 min\nSommeil\n8 min\nSérie complète · 20 min\n\nUne fois par semaine si le corps demande plus.\n\nCette semaine\nLes 30 jours\n\nColonne, nombril, souffle.\n\n1\n2\n3\n4\n5\n6\n7\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "programme": {
+   "url": "/programme",
+   "text": "Sadhana\nLes 30 jours\n\nQuatre semaines, trois centres. La colonne se remplit à mesure.\n\nAjna, couronne\nMaîtrise\nCœur, poumons\nClarté\nRacine, nombril\nAncrage, puis Feu\n\nSEMAINE 1 · 18–25 MIN\n\nAncrage\n1\nPremière colonne\n16 min · Colonne et souffle\n2\nColonne vivante\n18 min · Flexions et torsions\n3\nFeu navel\n15 min · Centre navel\n4\nLe souffle se pose\n15 min · Respiration\n5\nSat Kriya — 3 minutes\n15 min · Sat Kriya\n6\nKriya de la colonne\n19 min · Série dorsale\n7\nSilence du septième jour\n19 min · Intégration\n\nSEMAINE 2 · 25–32 MIN\n\nFeu\n8\nAllumer le feu\n14 min · Souffle de feu\n9\nSat Kriya — 7 minutes\n20 min · Sat Kriya\n10\nKriya Nabhi\n15 min · Nabhi\n11\nOuvrir le cœur\n16 min · Sternum\n12\nPoumons clairs\n16 min · Poumons\n13\nChamp magnétique\n17 min · Énergie\n14\nRepos du feu\n19 min · Intégration\n\nSEMAINE 3 · 30–38 MIN\n\nClarté\n15\nTroisième œil\n20 min · Ajna\n16\nSat Kriya — 11 minutes\n24 min · Sat Kriya\n17\nGorge claire\n15 min · Gorge\n18\nCourage\n17 min · Volonté\n19\nFoie et feu doux\n14 min · Digestion\n20\nSystème glandulaire\n16 min · Glandes\n21\nSon courant\n22 min · Nada\n\nSEMAINE 4 · 35–45 MIN\n\nMaîtrise\n22\nSadhana du matin\n20 min · Série du matin\n23\nSat Kriya — 15 minutes\n29 min · Sat Kriya\n24\nÉlévation\n20 min · Canal central\n25\nOnze minutes de souffle\n21 min · Méditation\n26\nColonne de lumière\n22 min · Axe\n27\nPratique complète\n25 min · Synthèse\n28\nLong Sat Nam\n25 min · Mantra\n29\nIntégration\n21 min · Essentiel\n30\nClôture\n32 min · Sadhana complète\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "souffle-aide": {
+   "url": "/souffle",
+   "text": "Sadhana\n\nAVANT LE PREMIER SOUFFLE\n\nPourquoi\n\nLe souffle fait la kriya. Ici tu apprends un rythme. Les yeux peuvent se fermer.\n\nLes quatre\n\nUn bouton, une intention.\n\nLongue — Inspire calme, expire calme. Pour arriver, ou redescendre.\nFeu — Souffle rapide par le nez, nombril. Jamais le soir. Jamais si vertige.\nCarrée — 4 temps partout. Pour l’agitation mentale.\nSat Nam — Le mantra sur le souffle. Travail quotidien.\nFeu\n\nNez seulement, nombril. Arrête si vertige, grossesse ou douleur. Pas le soir.\n\nComment\n\nChoisir le type. Si Longue, un ratio. 3 min pour commencer, puis Démarrer. La barre et la vibration marquent l’inspire et l’expire.\n\nGlisse · 1 / 4\n\nEntrer dans le labo\n\nLABORATOIRE\n\nUn souffle à la fois.\n\nTu entraînes le rythme ici. La séance du jour assemble ensuite souffle + posture.\n\nSouffle\n\nLongue\nFeu\nCarrée\nSat Nam\n\nInspire calme, expire calme. Pour arriver, ou redescendre.\n\n✓ 4-4\nstable\n4-6\ncalme\n4-8\ndescente, soir\n1 min\n✓ 3 min\n7 min\n11 min\nDémarrer\nQuand l’ouvrir\nPressé ou agité → Longue 4-6 ou 4-8, 3 min\nAvant un jour Feu / Sat Kriya → Feu 1 à 3 min, puis 1 min de Longue\nTête qui tourne → Carrée, 3 min\nPas le temps du jour complet → Sat Nam, 3 min\n\nUn seul outil. Pas les quatre d’affilée.\n\nMantras\n\nEn boucle. Le volume ne suit pas l’assistant.\n\nVolume\nSat Nam\nBoucle\nWahe Guru\nBoucle\nOng Namo\nBoucle\nLong Sat Nam\nBoucle\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "souffle": {
+   "url": "/souffle",
+   "text": "Sadhana\n\nLABORATOIRE\n\nUn souffle à la fois.\n\nTu entraînes le rythme ici. La séance du jour assemble ensuite souffle + posture.\n\nSouffle\n\nLongue\nFeu\nCarrée\nSat Nam\n\nInspire calme, expire calme. Pour arriver, ou redescendre.\n\n✓ 4-4\nstable\n4-6\ncalme\n4-8\ndescente, soir\n1 min\n✓ 3 min\n7 min\n11 min\nDémarrer\nQuand l’ouvrir\nPressé ou agité → Longue 4-6 ou 4-8, 3 min\nAvant un jour Feu / Sat Kriya → Feu 1 à 3 min, puis 1 min de Longue\nTête qui tourne → Carrée, 3 min\nPas le temps du jour complet → Sat Nam, 3 min\n\nUn seul outil. Pas les quatre d’affilée.\n\nMantras\n\nEn boucle. Le volume ne suit pas l’assistant.\n\nVolume\nSat Nam\nBoucle\nWahe Guru\nBoucle\nOng Namo\nBoucle\nLong Sat Nam\nBoucle\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "journal": {
+   "url": "/journal",
+   "text": "Sadhana\nJournal\n\nNombril, colonne, un mot.\n\nNombril\n\nFroide\nTiède\nChaude\n\nColonne\n\nLourde\nNeutre\nVive\nUn mot\nEnregistrer\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "voie": {
+   "url": "/a-propos",
+   "text": "Sadhana\nLa voie\n\nL’assistant est une voix enregistrée, en français. Elle explique la posture, dit quoi contracter, marque les premiers souffles, puis se tait. Le plein écran cache le reste de l’écran.\n\nRéglages\nPlein\nDoux\nCloche allumée\nAssistant audio allumé\nVibration au souffle allumée\nRevoir l’aide du souffle\nRéveil\n\nÇa ne réveille pas le téléphone. Aucune alarme : si l’app est fermée, rien ne sonne. L’heure sert seulement à écrire « C’est l’heure » quand tu l’ouvres dans les 90 minutes qui suivent.\n\nAfficher la ligne\n\nVoix enregistrée, pas celle du téléphone. Monte le volume. Le souffle de feu reste sans mots. Vertige, grossesse, douleur vive : saute l’exercice.\n\nAujourd’hui\nProgramme\nSouffle\nJournal\nVoie"
+  },
+  "pratique-jour1": {
+   "url": "/pratique/1",
+   "text": "JOUR 1\n\nPremière colonne\n\nTu t’assieds, tu respires, tu bouges la colonne.\n\nVoix enregistrée. La figure montre le geste, au rythme du souffle.\n\nOuverture\n1:30\nCercles de cou\n1:00\nHaussements d’épaules\n1:00\nFlexion de la colonne\n3:00\nChat-vache\n2:00\nRespiration longue et profonde\n3:00\nRelaxation profonde\n3:00\nFermeture\n1:30\nCommencer · 16 min"
+  },
+  "lecteur-jour1": {
+   "url": "/pratique/1",
+   "text": "Ouverture\n\n1:28\n\nInspire\n\nMains au sternum. Contracter le cœur.\n\nOng Namo Guru Dev Namo\n« Je m’incline devant le sage en moi. »\n3 à 7 fois. Mains au sternum. Contracter le cœur.\nPasser\nPause\nÉcran noir"
+  }
+ }
+}
