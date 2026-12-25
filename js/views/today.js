@@ -4,7 +4,7 @@ import { KRIYAS, WEEK, LEVELS, kriya } from '../data/kriyas.js';
 import { icon, logo, esc, cap, frenchDate } from '../ui/dom.js';
 import { figureTag, hydrate } from '../ui/figure.js';
 import { buzz } from '../core/voice.js';
-import { themeButton, bindTheme, levelPicker } from '../ui/common.js';
+import { themeButton, bindTheme, levelPicker, PILIER_URL } from '../ui/common.js';
 
 let chosen = null;
 export function today(main) {
@@ -50,6 +50,7 @@ export function today(main) {
           const short = WEEK[d.weekday].rest ? 'Repos' : kriya(WEEK[d.weekday].options[0]).name.replace(' the Chakras', '').replace('Basic Spinal', 'Spinal').replace('Third Eye', 'Ajna');
           return `<li class="${d.date === date ? 'today' : ''} ${done ? 'done' : ''}"><b>${WEEK[d.weekday].day.slice(0, 3)}</b><span>${short}</span>${done ? icon('check') + '<span class="visually-hidden">fait</span>' : ''}</li>`;
         }).join('')}</ol></section>
+      <a class="link" data-pilier href="${PILIER_URL}" target="_blank" rel="noopener">Haltères · Pilier</a>
       <section aria-labelledby="h-all"><h2 id="h-all">Les kriyas</h2>
         <ul class="list">${KRIYAS.map((x) => `<li><a class="item" href="#/seance/kriya/${x.id}"><span class="grow"><strong>${esc(x.name)}</strong><span class="muted small">${esc(x.focus)}</span></span><span class="muted">${minutes(x.total)} min</span></a></li>`).join('')}</ul></section>
     </div>`;

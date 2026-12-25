@@ -85,7 +85,7 @@ export function player(main, kind, ref) {
     mountFigure(q('.figure'), x.fig, x.name);
     q('[data-prev]').disabled = i === 0;
     q('[data-black-name]').textContent = x.name;
-    say(x.audio, x.voice || x.cue);
+    say(x.audio, x.voice || x.cue, x.id && 'c-' + x.id);
     t = ticker((el) => tick(x, el));
     paint(); tick(x, 0);
   }
@@ -112,6 +112,15 @@ export function player(main, kind, ref) {
       say(null, HOLD_VOICE);
     }
     if (x.swapAt != null && el >= x.swapAt && !flags.swap) { flags.swap = true; buzz(30); say('change-sens', 'Change de sens.'); note('Change de sens.'); }
+    for (const [n, ev] of (x.events || []).entries()) {
+      if (el >= ev.at && !flags['e' + n]) { flags['e' + n] = true; if (el - ev.at < 3) { buzz(20); bell(true); say(null, ev.text); note(ev.text); } }
+    }
+    if (x.endAt != null && el >= x.endAt && !flags.end) {
+      flags.end = true;
+      const after = s.steps[i + 1];
+      note(after ? `Transition. Prépare : ${after.name}.` : 'La vidéo se termine ici. Reste en silence.');
+      bell(true);
+    }
     if (x.figs) {
       const fig = x.figs[Math.floor(el / x.cycle) % x.figs.length];
       if (q('.figure').dataset.pose !== fig) mountFigure(q('.figure'), fig, x.name);
@@ -143,8 +152,8 @@ export function player(main, kind, ref) {
     halt(); release?.(); release = null;
     main.innerHTML = `<div class="player solo"><header class="player-top"><p class="grow muted">${esc(s.title)}</p></header>
       <section class="card stage" tabindex="0" aria-label="Journal de la séance"><h1 tabindex="-1">Comment tu te sens ?</h1><p class="muted small" data-recorded>${recorded ? (s.kind === 'kriya' ? 'Kriya cochée dans ton parcours.' : 'Séance notée. Seules les kriyas cochent le jour.') : 'Moins de la moitié pratiquée : la séance n’est pas cochée.'}</p>
-      ${s.after ? '<p class="small">Si tu sens agitation ou pression dans la tête, demain ce sera Basic Spinal.</p>' : ''}${journalForm()}</section>
-      <footer class="player-bottom"><a class="btn quiet grow" href="#/aujourdhui">Sans noter</a></footer></div>`;
+      ${s.after ? '<p class="small">Si tu sens agitation ou pression dans la tête, demain ce sera Basic Spinal.</p>' : ''}${journalForm(true)}</section>
+      <footer class="player-bottom"><a class="btn quiet" href="#/aujourdhui">Sans noter</a><button type="submit" form="journal-form" class="btn primary grow">Enregistrer</button></footer></div>`;
     main.querySelector('h1').focus();
     bindJournal(main.querySelector('form'), s, () => go('journal'));
   }

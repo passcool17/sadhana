@@ -56,7 +56,7 @@ test('souffle : carrée et Sat Nam', () => {
 });
 
 test('voix : chaque son listé existe ; les autres passent par la synthèse vocale', () => {
-  assert.equal(AUDIO.length, 66);
+  assert.ok(AUDIO.length >= 66);
   for (const a of AUDIO) assert.ok(exists('audio/' + a + '.mp3'), a);
   const missing = Object.values(EXERCISES).filter((x) => x.audio && !AUDIO.includes(x.audio));
   console.log('sans enregistrement :', missing.map((x) => x.audio).join(', '));

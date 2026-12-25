@@ -17,7 +17,7 @@ export function kriyaSession(id, level = 'standard') {
   const k = KRIYAS.find((x) => x.id === id); if (!k) return null;
   const steps = k.steps.map((s, i) => {
     const dur = (k.steps[i + 1]?.t ?? k.total) - s.t;
-    return { ...s, dur, holdAt: s.hold ? s.hold - s.t : null, swapAt: s.swap ? s.swap - s.t : null, adapt: level === 'standard' ? '' : s[level] || '' };
+    return { ...s, dur, holdAt: s.hold ? s.hold - s.t : null, swapAt: s.swap ? s.swap - s.t : null, endAt: s.end ? s.end - s.t : null, events: (s.events || []).map(([at, text]) => ({ at: at - s.t, text })), adapt: level === 'standard' ? '' : s[level] || '' };
   });
   return { kind: 'kriya', ref: id, title: k.name, level, after: !!k.after, video: k.video, alt: k.alt, intro: k.intro, steps, total: k.total };
 }

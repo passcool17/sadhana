@@ -21,7 +21,7 @@ function tts(text) {
   synth.cancel(); synth.speak(u);
 }
 /** Dit un fichier enregistré (nom sans .mp3), ou le texte si le fichier manque. */
-export function say(name, text) {
+export function say(name, text, then) {
   if (!state().settings.voice) return;
   stop();
   if (!name || !have.has(name)) return tts(text);
@@ -29,7 +29,7 @@ export function say(name, text) {
   player ||= new Audio();
   player.volume = 1; player.playbackRate = 1;
   player.onerror = () => mine === token && tts(text);
-  player.onended = null;
+  player.onended = then && have.has(then) ? () => { if (mine === token) say(then); } : null;
   player.src = `audio/${name}.mp3`;
   player.play().catch(() => mine === token && tts(text));
 }

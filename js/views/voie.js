@@ -1,7 +1,7 @@
 import { state, setSetting } from '../core/state.js';
 import { WEEK, RULES, MANTRAS_OUVERTURE, KRIYAS, kriya } from '../data/kriyas.js';
 import { icon } from '../ui/dom.js';
-import { levelPicker, toggleRow, applyTheme } from '../ui/common.js';
+import { levelPicker, toggleRow, applyTheme, PILIER_CARD } from '../ui/common.js';
 import { bell, buzz, say, unlock, stop } from '../core/voice.js';
 
 export function voie(main) {
@@ -15,6 +15,7 @@ export function voie(main) {
         ${toggleRow('voice', 'Voix')}${toggleRow('sound', 'Cloche')}${toggleRow('haptic', 'Vibration')}
         <fieldset class="seg-wrap"><legend>Thème</legend><div class="seg">${[['auto', 'Auto'], ['light', 'Clair'], ['dark', 'Sombre']].map(([v, l]) => `<button type="button" data-theme-set="${v}" aria-pressed="${s.theme === v}">${l}</button>`).join('')}</div></fieldset>
         <button type="button" class="btn ghost" data-test>${icon('vol')} Essayer la voix et la cloche</button></section>
+      ${PILIER_CARD}
       <section><h2>Les mots, simplement</h2><dl>
         <dt>Serrer le bas (Mulbandh)</dt><dd>Contracter l’anus et les organes sexuels, rentrer le nombril. On le fait en retenant le souffle, à la fin d’un bloc.</dd>
         <dt>Gyan mudra</dt><dd>Mains sur les genoux, le bout de l’index touche le pouce.</dd>
@@ -26,8 +27,8 @@ export function voie(main) {
       <section><h2>La semaine type</h2><ul class="list">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<li class="item"><strong>${WEEK[d].day}</strong><span class="grow end">${WEEK[d].rest ? 'Repos ou Basic Spinal' : WEEK[d].options.map((o) => kriya(o).name).join(' ou ')}</span></li>`).join('')}</ul></section>
       <section><h2>Repères</h2><ul class="bullets">${RULES.map((r) => `<li>${r}</li>`).join('')}</ul></section>
       <section><h2>Prudence</h2><p class="notice">Adapte ou repose-toi au besoin. Étourdi : arrête un moment et bois de l’eau. Genoux sensibles : reste en tailleur. Cou tendre : demi-cercle seulement. Grossesse, hypertension ou condition médicale : demande à un médecin avant.</p></section>
-      <section><h2>Sources</h2><ul class="bullets">${KRIYAS.map((k) => `<li><a href="${k.video}" target="_blank" rel="noopener">${k.full}</a> (${k.id === 'om-swami' ? 'Om Swami' : 'Yogigems'})</li>`).join('')}</ul>
-        <p class="muted small">Résumés en français ; durées approximatives. Blocs ciblés, voix enregistrées et photo : ancienne app Sadhana. Polices Figtree et Fraunces (licence OFL). Icônes Lucide (licence ISC). Figures dessinées pour cette app.</p></section>
+      <section><h2>Sources</h2><ul class="sources">${KRIYAS.map((k) => `<li><a href="${k.video}" target="_blank" rel="noopener"><span>${k.full} <span class="muted small">· ${k.id === 'om-swami' ? 'Om Swami' : 'Yogigems'}</span></span></a></li>`).join('')}</ul>
+        <p class="muted small">Résumés en français ; durées approximatives. Blocs ciblés, la plupart des voix enregistrées et la photo : ancienne app Sadhana ; 12 sons ajoutés avec la voix de synthèse edge-tts (fr-CA, Sylvie). Polices Figtree et Fraunces (licence OFL). Icônes Lucide (licence ISC). Figures créées pour cette app : dessins générés par IA, puis vectorisés. Version 1.1.0.</p></section>
     </div>`;
     const again = (sel) => { draw(); main.querySelector(sel)?.focus({ preventScroll: true }); };
     main.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => { setSetting('level', b.dataset.level); buzz(); again(`[data-level="${b.dataset.level}"]`); }));

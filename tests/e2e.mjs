@@ -4,7 +4,9 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 const root = new URL('../', import.meta.url).pathname;
-const OUT = process.env.OUT ?? '/workspace/qa/sadhana/v1.0.0/local';
+const OUT = process.env.OUT ?? '/workspace/qa/sadhana/v1.1.0/local';
+const VERSION = /CACHE = '([^']+)'/.exec(fs.readFileSync(new URL('../sw.js', import.meta.url), 'utf8'))[1];
+const SOUNDS = Number(process.env.SOUNDS ?? 78); // 66 d’origine + 12 nouveaux
 const AXE = process.env.AXE ?? '/workspace/pilier-work/node_modules/axe-core/axe.min.js';
 fs.mkdirSync(OUT, { recursive: true });
 let server, BASE = process.env.BASE;
@@ -51,6 +53,8 @@ const layout = async (page, where) => {
 const visit = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); await page.waitForTimeout(450); };
 const shot = (page, name, full = false) => page.screenshot({ path: `${OUT}/${name}.png`, fullPage: full });
 const ROUTES = ['aujourdhui', 'programme', 'programme/jours', 'souffle', 'journal', 'voie', 'seance/kriya/basic-spinal', 'seance/kriya/om-swami', 'seance/bloc/1', 'seance/mini/sommeil'];
+
+if (process.env.BASE) { const r = await fetch(new URL('CEDULE-KUNDALINI.md', BASE)); ok(r.status === 404, 'cédule privée absente en ligne ' + r.status); }
 
 // 1. Toutes les pages, trois formats, clair et sombre.
 for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412, 'light'], [915, 412, 'dark'], [1280, 800, 'light'], [360, 640, 'light']]) {
@@ -122,10 +126,10 @@ for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412
   await page.click('[data-skip]'); await page.waitForSelector('form.journal');
   ok((await page.textContent('[data-recorded]')).includes('cochée dans ton parcours'), 'kriya cochée');
   await axe(page, 'journal de séance'); await layout(page, 'journal de séance'); await shot(page, 'journal-seance');
-  await page.click('form.journal [type="submit"]'); ok((await page.textContent('.error')).length > 0, 'journal vide refusé');
+  await page.click('button[form="journal-form"]'); ok((await page.textContent('.error')).length > 0, 'journal vide refusé');
   await page.click('label.chip:has(input[value]) >> nth=0');
   await page.fill('input[name="word"]', 'paisible'); await page.fill('textarea[name="note"]', 'Essai <b>sans HTML</b>');
-  await page.click('form.journal [type="submit"]'); await page.waitForSelector('.item.entry');
+  await page.click('button[form="journal-form"]'); await page.waitForSelector('.item.entry');
   ok(page.url().endsWith('#/journal'), 'retour au journal');
   await page.reload(); await page.waitForSelector('.item.entry');
   ok((await page.textContent('.item.entry')).includes('paisible') && (await page.textContent('.item.entry')).includes('<b>sans HTML</b>'), 'note conservée après rechargement, HTML échappé');
@@ -142,6 +146,77 @@ for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412
   ok(await page.locator('.item.entry').count() === 1, 'mauvais fichier refusé sans perte');
   await visit(page, '#/aujourdhui'); ok((await page.textContent('h1')).includes('1 / 30'), 'parcours 1 / 30');
   await shot(page, 'aujourdhui-fait');
+  await ctx.close();
+}
+
+// 3b. Correctifs 1.1.0 : liens, journal de fin en paysage, Om Swami Doux.
+{
+  const { ctx, page } = await open(412, 915);
+  await page.goto(BASE); await page.waitForSelector('h1');
+  for (const route of ['voie', 'aujourdhui']) {
+    await visit(page, '#/' + route);
+    const links = await page.$$eval('[data-pilier]', (a) => a.map((x) => ({ href: x.href, target: x.target, rel: x.rel, h: x.getBoundingClientRect().height })));
+    ok(links.length === 1 && links[0].href === 'https://passcool17.github.io/pilier/' && links[0].target === '_blank' && links[0].rel.includes('noopener') && links[0].h >= 44, route + ' lien Pilier ' + JSON.stringify(links));
+    if (route === 'voie') {
+      const hs = await page.$$eval('.sources a', (a) => a.map((x) => x.getBoundingClientRect().height));
+      ok(hs.length === 5 && hs.every((h) => h >= 44), 'liens sources 44 px ' + hs);
+      await page.locator('.sources').scrollIntoViewIfNeeded(); await shot(page, 'voie-liens');
+      await page.locator('[data-pilier]').scrollIntoViewIfNeeded(); await shot(page, 'voie-pilier');
+    }
+  }
+  await visit(page, '#/voie'); await page.click('[data-level="doux"]');
+  await page.goto(BASE + '#/pratique/kriya/om-swami'); await page.reload(); await page.click('[data-begin]');
+  await page.click('[data-next]');
+  const doux = await page.textContent('.adapt');
+  ok(/Coude posé/.test(doux) && /bras fatigue/.test(doux), 'Om Swami : consigne Doux ' + doux);
+  await page.waitForSelector('.figure svg'); await shot(page, 'om-swami-doux');
+  await ctx.close();
+}
+for (const [w, h, scheme] of [[915, 412, 'light'], [915, 412, 'dark'], [740, 360, 'light'], [412, 915, 'light']]) {
+  const tag = w + 'x' + h + '-' + scheme;
+  const { ctx, page } = await open(w, h, scheme);
+  await page.goto(BASE + '?vitesse=60#/pratique/mini/anxiete'); await page.click('[data-begin]');
+  await page.waitForSelector('[data-skip]', { timeout: 60000 }); await page.click('[data-skip]'); await page.waitForSelector('form.journal');
+  await page.waitForTimeout(300);
+  const b = await page.$eval('button[form="journal-form"]', (e) => { const r = e.getBoundingClientRect(); const top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return { top: r.top, bottom: r.bottom, h: r.height, vh: innerHeight, shown: e === top || e.contains(top), text: e.textContent }; });
+  ok(b.text === 'Enregistrer' && b.top >= 0 && b.bottom <= b.vh && b.h >= 44 && b.shown, tag + ' Enregistrer visible sans défiler ' + JSON.stringify(b));
+  await layout(page, tag + ' journal de fin'); await axe(page, tag + ' journal de fin'); await shot(page, 'journal-seance-' + tag);
+  await page.click('button[form="journal-form"]'); ok((await page.textContent('.error')).length > 0, tag + ' vide refusé');
+  await page.click('label.chip >> nth=0'); await page.click('button[form="journal-form"]'); await page.waitForSelector('.item.entry'); ok(true, tag + ' enregistré');
+  await ctx.close();
+}
+
+// 3c. Les 6 exercices ont leur MP3, suivi du rappel c-… ; aucune voix du téléphone.
+{
+  const { ctx, page } = await open(412, 915);
+  await ctx.addInitScript(() => {
+    window.__tts = []; window.__played = [];
+    if (window.speechSynthesis) speechSynthesis.speak = (u) => window.__tts.push(u.text);
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () { window.__played.push(this.src.split('/').pop()); window.__el = this; return play.call(this); };
+  });
+  await page.goto(BASE); await page.waitForSelector('h1');
+  const found = await page.evaluate(async () => {
+    const { DAYS, EXTRAS } = await import('./js/data/targeted.js');
+    const out = {};
+    for (const id of ['spinal-flex', 'savasana', 'stretch-pose', 'frog', 'baby', 'rock']) {
+      const all = [...DAYS.map((d, i) => ['bloc', i + 1, d]), ...Object.entries(EXTRAS).map(([k, d]) => ['mini', k, d])];
+      const s = all.find(([, , d]) => d.items.some((x) => x[0] === id));
+      if (s) out[id] = { kind: s[0], ref: s[1], at: s[2].items.findIndex((x) => x[0] === id) };
+    }
+    return out;
+  });
+  ok(Object.keys(found).length === 6, 'les 6 exercices existent dans une séance ' + Object.keys(found));
+  for (const [id, f] of Object.entries(found)) {
+    await page.goto(BASE + '#/pratique/' + f.kind + '/' + f.ref); await page.reload(); await page.click('[data-begin]');
+    for (let n = 0; n < f.at; n++) await page.click('[data-next]');
+    await page.evaluate(() => { window.__tts.length = 0; });
+    await page.waitForTimeout(700);
+    const r = await page.evaluate(() => { const last = window.__played.at(-1); const ok = !window.__el.error; window.__el.dispatchEvent(new Event('ended')); return { last, ok }; });
+    await page.waitForTimeout(500);
+    const after = await page.evaluate(() => ({ last: window.__played.at(-1), tts: window.__tts, error: !!window.__el.error, t: window.__el.currentTime }));
+    ok(r.last === id + '.mp3' && r.ok && after.last === 'c-' + id + '.mp3' && !after.error && after.t > 0 && !after.tts.length, id + ' : MP3 puis rappel ' + JSON.stringify({ r, after }));
+  }
   await ctx.close();
 }
 
@@ -166,17 +241,17 @@ for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412
   const { ctx, page } = await open(412, 915);
   await page.goto(BASE); await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
-  const info = await page.evaluate(async () => {
-    const keys = await caches.keys(); const c = await caches.open('sadhana-v1.0.0'); const reqs = await c.keys();
+  const info = await page.evaluate(async (VERSION) => {
+    const keys = await caches.keys(); const c = await caches.open(VERSION); const reqs = await c.keys();
     const m = await (await fetch('manifest.webmanifest')).json();
     const ac = new AudioContext(); const bad = []; let sounds = 0;
     for (const r of reqs.filter((r) => r.url.endsWith('.mp3'))) { try { await ac.decodeAudioData(await (await fetch(r.url)).arrayBuffer()); sounds++; } catch { bad.push(r.url); } }
     const range = await fetch(reqs.find((r) => r.url.endsWith('.mp3')).url, { headers: { Range: 'bytes=0-99' } });
     return { keys, n: reqs.length, sounds, bad, range: range.status, len: (await range.arrayBuffer()).byteLength, icons: await Promise.all(m.icons.map(async (i) => (await fetch(i.src)).status)), start: m.start_url, display: m.display };
-  });
+  }, VERSION);
   console.log('cache', JSON.stringify(info));
-  ok(info.keys.includes('sadhana-v1.0.0') && info.n > 150, 'cache complet');
-  ok(info.sounds === 66 && !info.bad.length, 'les 66 sons se décodent ' + info.sounds);
+  ok(info.keys.includes(VERSION) && info.n > 150, 'cache complet');
+  ok(info.sounds === SOUNDS && !info.bad.length, 'les ' + SOUNDS + ' sons se décodent : ' + info.sounds);
   ok(info.range === 206 && info.len === 100, 'Range audio');
   ok(info.icons.every((s) => s === 200) && info.display === 'standalone', 'manifest et icônes');
   const cdp = await ctx.newCDPSession(page);

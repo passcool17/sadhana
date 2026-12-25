@@ -2,7 +2,9 @@
 """Écrit sw.js avec la liste exacte des fichiers de l’app (sans archive/, docs/, tests/, tools/)."""
 import os, json
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-VERSION = 'sadhana-v1.0.0'
+VERSION = 'sadhana-v1.1.0'
+sounds = sorted(n[:-4] for n in os.listdir(os.path.join(root, 'audio')) if n.endswith('.mp3') and os.path.getsize(os.path.join(root, 'audio', n)) > 1000)
+open(os.path.join(root, 'js', 'data', 'audio.js'), 'w').write('// Généré par tools/build-sw.py : sons présents dans audio/.\nexport const AUDIO = ' + json.dumps(sounds).replace('"', "'") + ';\n')
 head = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg']
 files = []
 for d in ['css', 'js', 'exercises', 'audio', 'fonts', 'icons', 'media']:

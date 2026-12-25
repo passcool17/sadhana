@@ -5,7 +5,13 @@ Kundalini yoga guidé à la voix : kriyas de la semaine, parcours de 30 jours, s
 **En ligne : https://passcool17.github.io/sadhana/**
 
 ## État
-**v1.0.0** (25 décembre 2026), testée en local et en ligne dans Chrome. Pas encore testée sur un vrai téléphone ni par le testeur.
+**v1.1.0** (25 décembre 2026), testée en local et en ligne dans Chrome sans écran. Pas encore testée sur un vrai téléphone ni par le testeur.
+
+### Nouveau dans la 1.1.0
+- 44 postures redessinées au trait : dessins **générés par IA** puis vectorisés (clair et sombre). Certaines deuxièmes images bougent très peu ou sont une déformation de la première ; étirement : tête non soulevée ; doigts au front : mains devant une partie des yeux.
+- 12 MP3 ajoutés (flexion, savasana, étirement, grenouille, enfant, bascule, et leurs rappels « quoi serrer »), voix de synthèse **edge-tts fr-CA-SylvieNeural** ; timbre plus clair que les 66 sons d’origine. Le rappel est de nouveau joué après la consigne.
+- Fins de blocs et repères aux horodatages des vidéos.
+- Consigne Doux pour Om Swami ; liens de la Voie d’au moins 44 px ; « Enregistrer » visible en paysage ; lien vers Pilier (Voie et Aujourd’hui).
 
 ## Fonctions
 - **Aujourd’hui** : jour x / 30, kriya de la semaine, intensité Doux / Standard (défaut) / Intense, bloc ciblé du jour, pratiques Éveil, Anxiété, Sommeil et Série, semaine.
@@ -20,17 +26,18 @@ Kundalini yoga guidé à la voix : kriyas de la semaine, parcours de 30 jours, s
 - Seules les kriyas cochent le parcours de 30 jours (un jour par date).
 - Après 7 jours ou plus sans kriya, Basic Spinal est proposé.
 - Durées des étapes approximatives (horodatages des vidéos). Om Swami : 3 minutes, durée proposée.
-- Sans enregistrement (voix du téléphone) : flexion, savasana, étirement, grenouille, enfant, bascule.
+- Les exercices ciblés ont leur son enregistré. Plusieurs consignes des kriyas et les repères passent encore par la voix du téléphone.
+- Sans horodatage exact : les étapes d’Om Swami et l’alternance des 3 tours de la prise de l’ours (environ 21 s).
 
 ## Développer
 ```
 python3 tools/build-sw.py   # après tout changement de fichier (et changer VERSION à chaque version)
 npm test                    # logique
 node tests/e2e.mjs          # parcours complet (BASE=<url> pour le site en ligne)
-python3 tools/figures.py    # figures SVG
+python3 tools/vectorize.py  # figures SVG (dessins de tools/art/, générés par IA ; demande numpy et opencv)
 ```
 `archive/` et `docs/` conservent l’ancienne app (voir docs/STRUCTURE.md).
 
 ## Prochaines étapes
 - Essai sur le S20 FE (voix, écran allumé, vibration, installation) puis test par le testeur.
-- Figures à raffiner selon les retours.
+- Retouches des dessins selon les retours.
