@@ -1,0 +1,30 @@
+/* Papier chaud et terre cuite. Sombre : charbon chaud et safran. */
+@font-face { font-family: Figtree; src: url(../fonts/figtree-latin.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: Figtree; src: url(../fonts/figtree-latin-ext.woff2) format('woff2'); font-weight: 300 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+@font-face { font-family: Fraunces; src: url(../fonts/fraunces-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Fraunces; src: url(../fonts/fraunces-latin-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+:root {
+  color-scheme: light;
+  --bg: #f3eee6; --surface: #fbf8f2; --surface-2: #e9e1d3; --ink: #1f1a16; --muted: #5d554c; --line: #ddd3c4; --line-strong: #877b6c;
+  --accent: #7a4a38; --on-accent: #fbf8f2; --accent-soft: #efe0d5; --plate: #fbf8f2;
+  --fig-skin: #c4906f; --fig-top: #a9583a; --fig-pant: #4a3a34; --fig-hair: #33251f; --fig-mat: #dfd1b8; --fig-accent: #b8602a;
+  --shadow: 0 1px 2px rgb(60 40 25 / .07), 0 6px 18px rgb(60 40 25 / .06);
+  --font: Figtree, system-ui, sans-serif; --display: Fraunces, Georgia, serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --r: 18px; --r-sm: 12px; --tap: 48px;
+}
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    --bg: #1d1916; --surface: #2a2420; --surface-2: #39302a; --ink: #f0e9df; --muted: #bfb3a5; --line: #463c34; --line-strong: #8f8172;
+    --accent: #eb9a63; --on-accent: #251409; --accent-soft: #46311f; --plate: #2a2420;
+    --fig-skin: #cf9f7f; --fig-top: #d07a4c; --fig-pant: #8d7a6c; --fig-hair: #5e4638; --fig-mat: #4a3f35; --fig-accent: #f0a35c;
+    --shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='auto'], :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #1d1916; --surface: #2a2420; --surface-2: #39302a; --ink: #f0e9df; --muted: #bfb3a5; --line: #463c34; --line-strong: #8f8172;
+    --accent: #eb9a63; --on-accent: #251409; --accent-soft: #46311f; --plate: #2a2420;
+    --fig-skin: #cf9f7f; --fig-top: #d07a4c; --fig-pant: #8d7a6c; --fig-hair: #5e4638; --fig-mat: #4a3f35; --fig-accent: #f0a35c;
+    --shadow: none;
+  }
+}
