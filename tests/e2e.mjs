@@ -90,7 +90,7 @@ for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412
 for (const [w, h, scheme] of [[412, 915, 'light'], [412, 915, 'dark'], [915, 412, 'light'], [915, 412, 'dark']]) {
   const tag = `${w}x${h}-${scheme}`;
   const { ctx, page } = await open(w, h, scheme);
-  await page.goto(BASE + '#/pratique/kriya/basic-spinal'); await page.waitForSelector('[data-begin]');
+  await page.goto(BASE + '#/pratique/kriya/basic-spinal'); await page.waitForSelector('[data-begin]'); await page.waitForSelector('.figure svg');
   await layout(page, tag + ' prêt'); await axe(page, tag + ' prêt'); await shot(page, 'lecteur-pret-' + tag);
   await page.click('[data-begin]'); await page.waitForTimeout(1300);
   ok(await page.locator('#nav').isHidden(), tag + ' menu caché en séance');
