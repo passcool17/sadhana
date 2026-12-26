@@ -28,7 +28,7 @@ export function voie(main) {
       <section><h2>Repères</h2><ul class="bullets">${RULES.map((r) => `<li>${r}</li>`).join('')}</ul></section>
       <section><h2>Prudence</h2><p class="notice">Adapte ou repose-toi au besoin. Étourdi : arrête un moment et bois de l’eau. Genoux sensibles : reste en tailleur. Cou tendre : demi-cercle seulement. Grossesse, hypertension ou condition médicale : demande à un médecin avant.</p></section>
       <section><h2>Sources</h2><ul class="sources">${KRIYAS.map((k) => `<li><a href="${k.video}" target="_blank" rel="noopener"><span>${k.full} <span class="muted small">· ${k.id === 'om-swami' ? 'Om Swami' : 'Yogigems'}</span></span></a></li>`).join('')}</ul>
-        <p class="muted small">Résumés en français ; durées approximatives. Blocs ciblés, la plupart des voix enregistrées et la photo : ancienne app Sadhana ; 12 sons ajoutés avec la voix de synthèse edge-tts (fr-CA, Sylvie). Polices Figtree et Fraunces (licence OFL). Icônes Lucide (licence ISC). Figures créées pour cette app : dessins générés par IA, puis vectorisés. Version 1.1.0.</p></section>
+        <p class="muted small">Résumés en français ; durées approximatives. Blocs ciblés et photo : ancienne app Sadhana. Voix : 66 sons d’origine et 49 sons de synthèse edge-tts (fr-CA, Sylvie) adoucis. Polices Figtree et Fraunces (licence OFL). Icônes Lucide (licence ISC). Figures créées pour cette app : dessins générés par IA, puis vectorisés. Version 1.1.1.</p></section>
     </div>`;
     const again = (sel) => { draw(); main.querySelector(sel)?.focus({ preventScroll: true }); };
     main.querySelectorAll('[data-level]').forEach((b) => b.addEventListener('click', () => { setSetting('level', b.dataset.level); buzz(); again(`[data-level="${b.dataset.level}"]`); }));

@@ -1,7 +1,7 @@
 // Lecteur plein écran, une carte par étape : prêt → séance → silence → journal.
 import { state, addSession, setSetting } from '../core/state.js';
 import { session, breathPhase, clock, minutes, isoDay } from '../core/engine.js';
-import { HOLD_VOICE, MANTRAS_OUVERTURE, LEVELS } from '../data/kriyas.js';
+import { HOLD_AUDIO, MANTRAS_OUVERTURE, LEVELS } from '../data/kriyas.js';
 import { icon, esc, ask } from '../ui/dom.js';
 import { figureTag, hydrate, mountFigure, setFrame } from '../ui/figure.js';
 import { journalForm, bindJournal } from '../ui/journal-form.js';
@@ -85,7 +85,8 @@ export function player(main, kind, ref) {
     mountFigure(q('.figure'), x.fig, x.name);
     q('[data-prev]').disabled = i === 0;
     q('[data-black-name]').textContent = x.name;
-    say(x.audio, x.voice || x.cue, x.id && 'c-' + x.id);
+    // Les kriyas n’utilisent que des voix enregistrées : jamais la voix du téléphone.
+    say(x.audio, s.kind === 'kriya' ? null : x.voice || x.cue, x.id && 'c-' + x.id);
     t = ticker((el) => tick(x, el));
     paint(); tick(x, 0);
   }
@@ -109,11 +110,11 @@ export function player(main, kind, ref) {
     if (holding && !flags.hold) {
       flags.hold = true; buzz(30); bell(true);
       note(`Fin du bloc. ${x.holdCue || 'Grande inspiration, retiens. Serre le bas : anus, organes sexuels, nombril. Puis expire et relâche.'}`);
-      say(null, HOLD_VOICE);
+      say(HOLD_AUDIO, null);
     }
-    if (x.swapAt != null && el >= x.swapAt && !flags.swap) { flags.swap = true; buzz(30); say('change-sens', 'Change de sens.'); note('Change de sens.'); }
+    if (x.swapAt != null && el >= x.swapAt && !flags.swap) { flags.swap = true; buzz(30); say('change-sens', null); note('Change de sens.'); }
     for (const [n, ev] of (x.events || []).entries()) {
-      if (el >= ev.at && !flags['e' + n]) { flags['e' + n] = true; if (el - ev.at < 3) { buzz(20); bell(true); say(null, ev.text); note(ev.text); } }
+      if (el >= ev.at && !flags['e' + n]) { flags['e' + n] = true; if (el - ev.at < 3) { buzz(20); bell(true); say(ev.audio, null); note(ev.text); } }
     }
     if (x.endAt != null && el >= x.endAt && !flags.end) {
       flags.end = true;

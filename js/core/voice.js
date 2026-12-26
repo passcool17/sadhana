@@ -38,7 +38,7 @@ export function cue(label) {
   if (!state().settings.voice) return;
   if ((player && !player.paused && !player.ended) || window.speechSynthesis?.speaking) return;
   const name = { Inspire: 'inspire', Expire: 'expire', Retiens: 'hold', Vide: 'empty', Sat: 'sat', Nam: 'nam' }[label];
-  if (name) say(name, label);
+  if (name) say(name, null);
 }
 /** Mantra en boucle. Renvoie la fonction d’arrêt. */
 export function loop(clips, text, volume) {

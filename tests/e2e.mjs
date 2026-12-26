@@ -4,9 +4,9 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 const root = new URL('../', import.meta.url).pathname;
-const OUT = process.env.OUT ?? '/workspace/qa/sadhana/v1.1.0/local';
+const OUT = process.env.OUT ?? '/workspace/qa/sadhana/v1.1.1/local';
 const VERSION = /CACHE = '([^']+)'/.exec(fs.readFileSync(new URL('../sw.js', import.meta.url), 'utf8'))[1];
-const SOUNDS = Number(process.env.SOUNDS ?? 78); // 66 d’origine + 12 nouveaux
+const SOUNDS = Number(process.env.SOUNDS ?? 115); // 66 d’origine + 12 (1.1.0) + 37 (1.1.1)
 const AXE = process.env.AXE ?? '/workspace/pilier-work/node_modules/axe-core/axe.min.js';
 fs.mkdirSync(OUT, { recursive: true });
 let server, BASE = process.env.BASE;
@@ -184,6 +184,32 @@ for (const [w, h, scheme] of [[915, 412, 'light'], [915, 412, 'dark'], [740, 360
   await page.click('button[form="journal-form"]'); ok((await page.textContent('.error')).length > 0, tag + ' vide refusé');
   await page.click('label.chip >> nth=0'); await page.click('button[form="journal-form"]'); await page.waitForSelector('.item.entry'); ok(true, tag + ' enregistré');
   await ctx.close();
+}
+
+// 3d. Kriyas entières à l’horloge simulée : voix enregistrées seulement.
+{
+  const { KRIYAS, HOLD_AUDIO } = await import('../js/data/kriyas.js');
+  const { kriyaSession } = await import('../js/core/engine.js');
+  for (const k of KRIYAS) {
+    const { ctx, page } = await open(412, 915);
+    await page.addInitScript(() => {
+      window.__tts = []; window.__played = [];
+      if (window.speechSynthesis) speechSynthesis.speak = (u) => window.__tts.push(u.text);
+      HTMLMediaElement.prototype.play = function () { window.__played.push(this.src.split('/').pop().replace('.mp3', '')); return Promise.resolve(); };
+    });
+    await page.clock.install();
+    await page.goto(BASE + '?vitesse=10#/pratique/kriya/' + k.id); await page.click('[data-begin]');
+    for (let n = 0; n < 400 && !await page.locator('[data-skip]').count(); n++) await page.clock.runFor(2000);
+    const r = await page.evaluate(() => ({ tts: window.__tts, played: window.__played }));
+    const s = kriyaSession(k.id);
+    const want = new Set(s.steps.flatMap((x) => [x.audio, ...x.events.map((e) => e.audio), x.holdAt != null && HOLD_AUDIO, x.swapAt != null && 'change-sens']).filter(Boolean));
+    const lack = [...want].filter((a) => !r.played.includes(a));
+    ok(await page.locator('[data-skip]').count() === 1, k.id + ' : jouée jusqu’au silence');
+    ok(!lack.length, k.id + ' : tous les MP3 joués (' + want.size + ') manque ' + lack);
+    ok(!r.tts.length, k.id + ' : zéro synthèse vocale ' + r.tts.slice(0, 2));
+    console.log('voix', k.id, 'attendus', want.size, 'joués', r.played.length, 'tts', r.tts.length);
+    await ctx.close();
+  }
 }
 
 // 3c. Les 6 exercices ont leur MP3, suivi du rappel c-… ; aucune voix du téléphone.

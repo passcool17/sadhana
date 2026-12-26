@@ -5,7 +5,17 @@ Kundalini yoga guidé à la voix : kriyas de la semaine, parcours de 30 jours, s
 **En ligne : https://passcool17.github.io/sadhana/**
 
 ## État
-**v1.1.0** (25 décembre 2026), testée en local et en ligne dans Chrome sans écran. Pas encore testée sur un vrai téléphone ni par le testeur.
+**v1.1.1** (25 décembre 2026), testée en local et en ligne dans Chrome sans écran. Pas encore testée sur un vrai téléphone ; pas écoutée par une oreille humaine.
+
+### Nouveau dans la 1.1.1
+- Étirement : tête et épaules relevées, talons décollés. Om Swami : paume calme devant le front. Doigts au front : au-dessus des sourcils, yeux visibles.
+- Mouvements : deux poses distinctes qui suivent le souffle ; les postures tenues ont une seule image fixe.
+- Voix : 49 MP3 **edge-tts fr-CA-SylvieNeural** adoucis (12 refaits, 37 nouveaux pour les kriyas), 115 sons en tout. Les kriyas n’utilisent plus la voix du téléphone, même en cas d’échec de lecture (le texte reste à l’écran).
+
+Points faibles :
+- Contrôle automatique des 49 voix (rapport de Voix) : 45 réussis, 2 avertissements (`k-ours-coeur`, `k-cercles-cou-lourds`), 2 échecs (`e-chante-waheguru`, `k-cercles-cou-lents`) attribués à la reconnaissance vocale Whisper. Pas vérifiés à l’oreille.
+- Le mantra « Waheguru, Wahe Jio » en boucle de la page Souffle utilise encore la voix du téléphone.
+- Dessins générés par IA ; étirement et épaules retouchés par déformation géométrique ; la torsion change surtout la tête et les coudes ; la 2e image du lion reste peu de temps.
 
 ### Nouveau dans la 1.1.0
 - 44 postures redessinées au trait : dessins **générés par IA** puis vectorisés (clair et sombre). Certaines deuxièmes images bougent très peu ou sont une déformation de la première ; étirement : tête non soulevée ; doigts au front : mains devant une partie des yeux.
@@ -26,7 +36,7 @@ Kundalini yoga guidé à la voix : kriyas de la semaine, parcours de 30 jours, s
 - Seules les kriyas cochent le parcours de 30 jours (un jour par date).
 - Après 7 jours ou plus sans kriya, Basic Spinal est proposé.
 - Durées des étapes approximatives (horodatages des vidéos). Om Swami : 3 minutes, durée proposée.
-- Les exercices ciblés ont leur son enregistré. Plusieurs consignes des kriyas et les repères passent encore par la voix du téléphone.
+- Exercices ciblés et kriyas (consignes, rétentions, repères) : sons enregistrés.
 - Sans horodatage exact : les étapes d’Om Swami et l’alternance des 3 tours de la prise de l’ours (environ 21 s).
 
 ## Développer

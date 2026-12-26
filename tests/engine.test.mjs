@@ -1,8 +1,9 @@
+import { kriyaSession } from '../js/core/engine.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { session, progress, recommend, breathPhase, isoDay } from '../js/core/engine.js';
-import { KRIYAS, WEEK } from '../js/data/kriyas.js';
+import { KRIYAS, WEEK, HOLD_AUDIO } from '../js/data/kriyas.js';
 import { DAYS, EXERCISES } from '../js/data/targeted.js';
 import { AUDIO } from '../js/data/audio.js';
 
@@ -55,9 +56,20 @@ test('souffle : carrée et Sat Nam', () => {
   assert.equal(breathPhase('satnam', 1).label, 'Nam');
 });
 
-test('voix : chaque son listé existe ; les autres passent par la synthèse vocale', () => {
-  assert.ok(AUDIO.length >= 66);
+test('voix : 115 sons, tous présents', () => {
+  assert.equal(AUDIO.length, 115);
   for (const a of AUDIO) assert.ok(exists('audio/' + a + '.mp3'), a);
-  const missing = Object.values(EXERCISES).filter((x) => x.audio && !AUDIO.includes(x.audio));
-  console.log('sans enregistrement :', missing.map((x) => x.audio).join(', '));
+  for (const x of Object.values(EXERCISES)) if (x.audio) assert.ok(AUDIO.includes(x.audio), x.audio);
+});
+
+test('voix des kriyas : chaque étape, rétention et repère a son MP3 (aucune synthèse vocale)', () => {
+  const need = (name, what) => assert.ok(name && AUDIO.includes(name) && exists('audio/' + name + '.mp3'), what + ' : ' + name);
+  let steps = 0, events = 0;
+  for (const k of KRIYAS) for (const level of ['doux', 'standard', 'intense']) for (const x of kriyaSession(k.id, level).steps) {
+    need(x.audio, k.id + ' / ' + x.name); steps++;
+    for (const e of x.events) { need(e.audio, k.id + ' / ' + e.text); events++; }
+  }
+  assert.ok(steps > 100 && events === 24, steps + ' ' + events);
+  need(HOLD_AUDIO, 'rétention');
+  for (const n of ['change-sens', 'inspire', 'expire', 'hold', 'empty', 'sat', 'nam']) need(n, 'repère ' + n);
 });
